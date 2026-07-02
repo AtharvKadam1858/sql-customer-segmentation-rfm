@@ -1,0 +1,4001 @@
+payment_id,order_id,payment_method,payment_status,payment_amount
+1,1,Debit Card,Paid,20404.36
+2,2,Credit Card,Paid,43704.29
+3,3,COD,Paid,40624.25
+4,4,Debit Card,Paid,40985.54
+5,5,Net Banking,Paid,73567.71
+6,6,Debit Card,Paid,64272.97
+7,7,Net Banking,Refunded,0.0
+8,8,Credit Card,Paid,74136.84
+9,9,COD,Paid,72379.42
+10,10,Net Banking,Refunded,0.0
+11,11,Credit Card,Paid,39683.36
+12,12,UPI,Refunded,0.0
+13,13,COD,Paid,58723.63
+14,14,Debit Card,Paid,30112.51
+15,15,Debit Card,Paid,64520.99
+16,16,COD,Paid,54044.45
+17,17,Debit Card,Paid,46500.73
+18,18,UPI,Paid,56134.09
+19,19,Net Banking,Refunded,0.0
+20,20,UPI,Refunded,0.0
+21,21,Debit Card,Paid,59812.69
+22,22,COD,Paid,11344.95
+23,23,UPI,Paid,59542.7
+24,24,Credit Card,Paid,65377.55
+25,25,Net Banking,Paid,68505.76
+26,26,UPI,Paid,19421.31
+27,27,Credit Card,Paid,67640.1
+28,28,COD,Paid,33408.87
+29,29,Debit Card,Paid,48100.93
+30,30,Net Banking,Paid,63475.14
+31,31,Debit Card,Paid,8445.67
+32,32,UPI,Paid,22542.49
+33,33,UPI,Paid,29987.53
+34,34,Debit Card,Refunded,0.0
+35,35,Debit Card,Paid,60015.08
+36,36,Credit Card,Paid,47928.03
+37,37,UPI,Paid,7738.71
+38,38,Debit Card,Paid,59251.48
+39,39,Debit Card,Refunded,0.0
+40,40,COD,Paid,31454.98
+41,41,Credit Card,Refunded,0.0
+42,42,Debit Card,Refunded,0.0
+43,43,Net Banking,Paid,65344.57
+44,44,Net Banking,Refunded,0.0
+45,45,UPI,Paid,27750.24
+46,46,Debit Card,Paid,40474.64
+47,47,Debit Card,Paid,28886.4
+48,48,COD,Paid,50775.32
+49,49,UPI,Paid,24936.47
+50,50,Debit Card,Refunded,0.0
+51,51,UPI,Paid,30918.04
+52,52,Credit Card,Paid,74696.59
+53,53,COD,Paid,10606.97
+54,54,Net Banking,Paid,44256.86
+55,55,Net Banking,Paid,7877.11
+56,56,Net Banking,Paid,2937.36
+57,57,UPI,Refunded,0.0
+58,58,Debit Card,Refunded,0.0
+59,59,UPI,Paid,30161.4
+60,60,COD,Paid,7329.67
+61,61,Credit Card,Paid,4268.1
+62,62,COD,Refunded,0.0
+63,63,Credit Card,Paid,44185.54
+64,64,COD,Paid,58190.46
+65,65,Credit Card,Refunded,0.0
+66,66,UPI,Paid,19173.74
+67,67,Credit Card,Paid,1607.09
+68,68,UPI,Paid,24620.97
+69,69,UPI,Paid,55758.0
+70,70,COD,Paid,33896.5
+71,71,COD,Paid,34174.4
+72,72,COD,Refunded,0.0
+73,73,UPI,Refunded,0.0
+74,74,UPI,Paid,63623.74
+75,75,UPI,Paid,53573.9
+76,76,Debit Card,Paid,45818.16
+77,77,Debit Card,Paid,47664.22
+78,78,Net Banking,Paid,74599.77
+79,79,UPI,Paid,45604.3
+80,80,Credit Card,Paid,48993.29
+81,81,Debit Card,Paid,34140.84
+82,82,Debit Card,Paid,30205.4
+83,83,Credit Card,Paid,23783.01
+84,84,UPI,Paid,69262.39
+85,85,Debit Card,Paid,32674.8
+86,86,COD,Paid,41949.62
+87,87,Debit Card,Paid,25058.63
+88,88,UPI,Paid,70614.18
+89,89,COD,Paid,45230.55
+90,90,Credit Card,Paid,16349.04
+91,91,UPI,Paid,26583.49
+92,92,Net Banking,Paid,21253.33
+93,93,COD,Paid,73103.72
+94,94,Debit Card,Paid,48381.09
+95,95,Debit Card,Paid,13941.0
+96,96,Credit Card,Paid,26651.24
+97,97,UPI,Paid,49472.18
+98,98,Net Banking,Paid,56085.33
+99,99,Debit Card,Paid,25896.75
+100,100,UPI,Paid,70634.85
+101,101,UPI,Paid,12227.04
+102,102,COD,Paid,33511.92
+103,103,COD,Paid,31356.69
+104,104,COD,Paid,26215.38
+105,105,Credit Card,Paid,39756.59
+106,106,Credit Card,Paid,73841.2
+107,107,Debit Card,Paid,70926.64
+108,108,Net Banking,Paid,24945.12
+109,109,Credit Card,Paid,10124.33
+110,110,Debit Card,Paid,42124.91
+111,111,Net Banking,Paid,30081.8
+112,112,Debit Card,Paid,34751.69
+113,113,Net Banking,Paid,32481.68
+114,114,Debit Card,Paid,9080.42
+115,115,Debit Card,Paid,60198.5
+116,116,Net Banking,Paid,33035.03
+117,117,Debit Card,Paid,30333.51
+118,118,Credit Card,Paid,25793.74
+119,119,COD,Paid,38531.0
+120,120,Credit Card,Paid,67991.24
+121,121,Credit Card,Paid,8158.94
+122,122,UPI,Paid,11888.8
+123,123,Net Banking,Paid,71371.26
+124,124,COD,Paid,42498.29
+125,125,Debit Card,Paid,47829.72
+126,126,Debit Card,Paid,33262.33
+127,127,UPI,Paid,44560.77
+128,128,Debit Card,Paid,34899.82
+129,129,UPI,Refunded,0.0
+130,130,COD,Paid,44758.95
+131,131,UPI,Paid,71590.25
+132,132,Credit Card,Paid,68224.22
+133,133,UPI,Paid,45572.93
+134,134,Debit Card,Refunded,0.0
+135,135,UPI,Paid,6782.52
+136,136,COD,Refunded,0.0
+137,137,Debit Card,Paid,45930.5
+138,138,COD,Paid,30953.32
+139,139,UPI,Paid,59297.41
+140,140,Debit Card,Paid,7540.69
+141,141,COD,Paid,54418.16
+142,142,Credit Card,Paid,25335.47
+143,143,Net Banking,Paid,23612.26
+144,144,Debit Card,Refunded,0.0
+145,145,Credit Card,Paid,28562.61
+146,146,COD,Refunded,0.0
+147,147,Debit Card,Paid,48628.85
+148,148,Credit Card,Paid,27513.53
+149,149,Credit Card,Paid,71101.29
+150,150,UPI,Paid,12043.42
+151,151,COD,Refunded,0.0
+152,152,COD,Refunded,0.0
+153,153,Credit Card,Paid,44994.86
+154,154,Credit Card,Paid,57946.79
+155,155,Credit Card,Paid,33106.67
+156,156,Net Banking,Paid,45989.36
+157,157,Net Banking,Paid,40283.83
+158,158,Net Banking,Refunded,0.0
+159,159,COD,Paid,57823.17
+160,160,Credit Card,Paid,31690.23
+161,161,Net Banking,Paid,10810.69
+162,162,COD,Paid,41813.29
+163,163,Debit Card,Paid,21737.19
+164,164,Net Banking,Paid,67945.31
+165,165,Net Banking,Paid,71007.79
+166,166,Net Banking,Paid,69820.16
+167,167,UPI,Paid,28360.13
+168,168,UPI,Paid,17228.14
+169,169,Credit Card,Paid,48922.07
+170,170,Credit Card,Refunded,0.0
+171,171,UPI,Paid,53062.45
+172,172,Credit Card,Paid,1915.79
+173,173,Net Banking,Paid,70546.83
+174,174,UPI,Paid,58324.86
+175,175,COD,Paid,18263.74
+176,176,Net Banking,Refunded,0.0
+177,177,COD,Paid,40436.01
+178,178,UPI,Paid,54031.55
+179,179,Credit Card,Paid,26784.79
+180,180,Debit Card,Paid,50282.01
+181,181,COD,Paid,71528.57
+182,182,UPI,Refunded,0.0
+183,183,UPI,Paid,29322.66
+184,184,UPI,Paid,59244.74
+185,185,Credit Card,Paid,43851.8
+186,186,Credit Card,Paid,26746.28
+187,187,Net Banking,Refunded,0.0
+188,188,Net Banking,Paid,14079.71
+189,189,Credit Card,Paid,22361.47
+190,190,Net Banking,Paid,24011.89
+191,191,Credit Card,Paid,35768.28
+192,192,Debit Card,Paid,27094.58
+193,193,Net Banking,Paid,9773.39
+194,194,Debit Card,Refunded,0.0
+195,195,COD,Paid,37467.14
+196,196,UPI,Paid,60185.53
+197,197,COD,Refunded,0.0
+198,198,Debit Card,Paid,24430.25
+199,199,Credit Card,Paid,33720.72
+200,200,Debit Card,Paid,33571.17
+201,201,UPI,Paid,74862.22
+202,202,COD,Paid,50503.2
+203,203,Credit Card,Refunded,0.0
+204,204,Credit Card,Paid,51017.62
+205,205,Debit Card,Paid,18081.66
+206,206,Credit Card,Paid,71235.3
+207,207,Net Banking,Paid,34019.23
+208,208,Debit Card,Paid,6227.96
+209,209,UPI,Paid,23921.72
+210,210,Net Banking,Paid,55307.78
+211,211,Net Banking,Paid,9273.19
+212,212,Net Banking,Paid,74729.2
+213,213,Net Banking,Refunded,0.0
+214,214,UPI,Paid,67451.59
+215,215,Debit Card,Refunded,0.0
+216,216,Debit Card,Paid,5337.96
+217,217,Credit Card,Refunded,0.0
+218,218,Credit Card,Paid,38402.3
+219,219,Debit Card,Paid,18136.85
+220,220,COD,Paid,43134.67
+221,221,Debit Card,Paid,46090.15
+222,222,COD,Paid,74969.83
+223,223,UPI,Refunded,0.0
+224,224,Net Banking,Paid,72942.29
+225,225,COD,Paid,51168.12
+226,226,Credit Card,Paid,44290.06
+227,227,UPI,Refunded,0.0
+228,228,Debit Card,Paid,11899.65
+229,229,COD,Refunded,0.0
+230,230,COD,Paid,63522.06
+231,231,COD,Paid,9825.19
+232,232,COD,Paid,37941.7
+233,233,COD,Paid,13254.45
+234,234,UPI,Paid,63268.49
+235,235,COD,Paid,3886.9
+236,236,Net Banking,Paid,49009.18
+237,237,COD,Paid,48104.84
+238,238,Credit Card,Paid,48322.09
+239,239,UPI,Paid,30753.89
+240,240,Credit Card,Paid,33250.61
+241,241,Debit Card,Paid,45696.19
+242,242,Net Banking,Paid,74107.74
+243,243,UPI,Paid,57169.54
+244,244,Net Banking,Paid,18509.47
+245,245,Net Banking,Paid,10995.38
+246,246,Credit Card,Refunded,0.0
+247,247,Credit Card,Paid,70064.49
+248,248,Net Banking,Refunded,0.0
+249,249,UPI,Paid,65991.14
+250,250,Credit Card,Refunded,0.0
+251,251,Net Banking,Paid,26790.68
+252,252,Net Banking,Paid,66234.29
+253,253,Net Banking,Refunded,0.0
+254,254,Net Banking,Paid,66242.95
+255,255,COD,Paid,3870.56
+256,256,Net Banking,Paid,27508.02
+257,257,COD,Paid,34051.4
+258,258,UPI,Paid,46022.71
+259,259,COD,Refunded,0.0
+260,260,COD,Paid,56744.91
+261,261,Credit Card,Paid,37755.8
+262,262,Net Banking,Paid,25311.53
+263,263,Debit Card,Paid,45666.41
+264,264,COD,Paid,24230.49
+265,265,COD,Paid,63273.84
+266,266,Debit Card,Paid,40159.32
+267,267,UPI,Paid,61273.29
+268,268,UPI,Paid,43985.81
+269,269,COD,Refunded,0.0
+270,270,Net Banking,Paid,17451.97
+271,271,Net Banking,Paid,39555.31
+272,272,COD,Paid,61713.77
+273,273,Debit Card,Paid,8687.22
+274,274,Net Banking,Paid,11781.63
+275,275,UPI,Refunded,0.0
+276,276,Debit Card,Paid,10787.15
+277,277,Credit Card,Paid,36138.64
+278,278,Debit Card,Paid,68453.25
+279,279,Debit Card,Paid,58013.24
+280,280,Debit Card,Refunded,0.0
+281,281,Debit Card,Refunded,0.0
+282,282,Net Banking,Paid,22030.81
+283,283,Debit Card,Paid,36245.36
+284,284,Net Banking,Paid,9579.62
+285,285,Credit Card,Refunded,0.0
+286,286,UPI,Refunded,0.0
+287,287,Net Banking,Paid,69338.72
+288,288,COD,Paid,15554.07
+289,289,COD,Paid,20735.8
+290,290,COD,Paid,18563.12
+291,291,Net Banking,Paid,48026.87
+292,292,Credit Card,Paid,53943.18
+293,293,Credit Card,Refunded,0.0
+294,294,Net Banking,Refunded,0.0
+295,295,Debit Card,Paid,48965.13
+296,296,UPI,Paid,21763.44
+297,297,UPI,Paid,43272.93
+298,298,UPI,Refunded,0.0
+299,299,Debit Card,Paid,59203.07
+300,300,UPI,Paid,1190.4
+301,301,COD,Refunded,0.0
+302,302,COD,Refunded,0.0
+303,303,Debit Card,Paid,20826.36
+304,304,Credit Card,Paid,54968.38
+305,305,COD,Paid,55378.03
+306,306,Net Banking,Paid,56917.56
+307,307,UPI,Paid,38888.41
+308,308,Credit Card,Paid,73635.55
+309,309,Debit Card,Paid,19928.5
+310,310,UPI,Paid,22994.97
+311,311,UPI,Paid,49199.41
+312,312,Net Banking,Paid,9307.75
+313,313,Debit Card,Refunded,0.0
+314,314,Debit Card,Refunded,0.0
+315,315,Credit Card,Paid,46289.6
+316,316,COD,Paid,11912.32
+317,317,Net Banking,Paid,31480.5
+318,318,Credit Card,Paid,40545.07
+319,319,UPI,Paid,18936.17
+320,320,UPI,Paid,33782.72
+321,321,COD,Refunded,0.0
+322,322,Debit Card,Paid,43166.27
+323,323,COD,Paid,33417.12
+324,324,UPI,Paid,7275.15
+325,325,COD,Paid,10329.85
+326,326,Debit Card,Paid,42130.39
+327,327,UPI,Paid,2121.9
+328,328,Net Banking,Paid,16733.65
+329,329,UPI,Paid,52678.67
+330,330,Debit Card,Paid,73967.22
+331,331,Net Banking,Paid,13908.61
+332,332,Net Banking,Paid,74467.82
+333,333,COD,Refunded,0.0
+334,334,Credit Card,Paid,49188.29
+335,335,Credit Card,Paid,29782.87
+336,336,Net Banking,Refunded,0.0
+337,337,Net Banking,Paid,54072.5
+338,338,Debit Card,Paid,18939.65
+339,339,UPI,Paid,70337.07
+340,340,UPI,Paid,60806.12
+341,341,UPI,Paid,15853.08
+342,342,UPI,Paid,45034.97
+343,343,Credit Card,Paid,55670.31
+344,344,UPI,Refunded,0.0
+345,345,COD,Paid,38040.24
+346,346,Debit Card,Paid,43521.87
+347,347,COD,Paid,22981.45
+348,348,COD,Paid,31310.24
+349,349,Net Banking,Refunded,0.0
+350,350,Net Banking,Refunded,0.0
+351,351,Credit Card,Paid,24245.72
+352,352,Net Banking,Paid,28546.28
+353,353,Credit Card,Paid,63775.9
+354,354,Net Banking,Paid,68648.22
+355,355,Debit Card,Paid,39984.39
+356,356,Net Banking,Paid,25104.59
+357,357,Credit Card,Paid,7388.57
+358,358,COD,Paid,20500.39
+359,359,COD,Paid,65584.72
+360,360,Credit Card,Paid,50523.06
+361,361,Credit Card,Refunded,0.0
+362,362,Net Banking,Paid,72174.78
+363,363,Net Banking,Paid,52324.16
+364,364,Net Banking,Paid,41629.91
+365,365,Debit Card,Paid,40256.93
+366,366,UPI,Paid,38704.83
+367,367,Credit Card,Refunded,0.0
+368,368,Credit Card,Paid,23812.69
+369,369,COD,Paid,11371.24
+370,370,Credit Card,Paid,54140.89
+371,371,Credit Card,Paid,17636.39
+372,372,Debit Card,Refunded,0.0
+373,373,Net Banking,Paid,57370.37
+374,374,Credit Card,Paid,13033.41
+375,375,COD,Paid,54163.36
+376,376,UPI,Paid,71814.15
+377,377,Credit Card,Paid,4114.32
+378,378,UPI,Paid,17741.79
+379,379,COD,Paid,38177.1
+380,380,Net Banking,Paid,50173.23
+381,381,COD,Paid,36845.15
+382,382,Debit Card,Paid,1382.9
+383,383,Net Banking,Paid,73322.21
+384,384,Credit Card,Paid,8472.72
+385,385,Debit Card,Paid,14798.94
+386,386,Net Banking,Paid,59722.76
+387,387,Credit Card,Refunded,0.0
+388,388,UPI,Refunded,0.0
+389,389,Net Banking,Paid,30693.23
+390,390,UPI,Paid,47937.73
+391,391,Debit Card,Paid,63477.07
+392,392,COD,Refunded,0.0
+393,393,COD,Refunded,0.0
+394,394,Debit Card,Refunded,0.0
+395,395,Debit Card,Paid,42481.48
+396,396,Net Banking,Paid,72129.45
+397,397,COD,Paid,22796.13
+398,398,Net Banking,Paid,50939.1
+399,399,UPI,Paid,55611.02
+400,400,UPI,Paid,56036.51
+401,401,COD,Paid,17794.73
+402,402,Debit Card,Paid,46232.96
+403,403,Net Banking,Paid,47742.16
+404,404,Net Banking,Paid,17496.31
+405,405,Net Banking,Paid,14337.47
+406,406,Credit Card,Paid,58026.47
+407,407,Net Banking,Paid,5976.25
+408,408,Net Banking,Paid,58899.83
+409,409,Debit Card,Paid,27372.17
+410,410,Credit Card,Paid,27313.85
+411,411,COD,Paid,14460.69
+412,412,Debit Card,Paid,30899.29
+413,413,Debit Card,Paid,7433.29
+414,414,UPI,Paid,1419.38
+415,415,Credit Card,Refunded,0.0
+416,416,Credit Card,Paid,39322.29
+417,417,Credit Card,Paid,20534.46
+418,418,Debit Card,Paid,12956.95
+419,419,Credit Card,Paid,58808.66
+420,420,Credit Card,Paid,47065.01
+421,421,Net Banking,Paid,8469.44
+422,422,Debit Card,Paid,63200.2
+423,423,COD,Paid,25437.85
+424,424,Credit Card,Paid,22882.43
+425,425,Debit Card,Refunded,0.0
+426,426,COD,Paid,55248.14
+427,427,Net Banking,Paid,24778.52
+428,428,COD,Paid,8984.64
+429,429,UPI,Paid,13904.58
+430,430,Net Banking,Paid,34890.86
+431,431,Net Banking,Paid,62430.49
+432,432,Credit Card,Paid,37698.09
+433,433,Net Banking,Paid,49570.39
+434,434,COD,Paid,33955.47
+435,435,Net Banking,Refunded,0.0
+436,436,COD,Refunded,0.0
+437,437,Credit Card,Paid,48044.44
+438,438,COD,Paid,50019.69
+439,439,Net Banking,Paid,42459.91
+440,440,UPI,Paid,25203.95
+441,441,COD,Paid,7846.19
+442,442,Net Banking,Paid,43748.61
+443,443,COD,Paid,29639.5
+444,444,UPI,Paid,37784.7
+445,445,UPI,Paid,8288.93
+446,446,Debit Card,Paid,62433.17
+447,447,COD,Paid,26058.47
+448,448,Net Banking,Paid,26448.37
+449,449,UPI,Paid,5504.49
+450,450,Credit Card,Paid,63763.91
+451,451,Credit Card,Paid,18671.51
+452,452,Credit Card,Refunded,0.0
+453,453,Net Banking,Paid,47417.14
+454,454,Credit Card,Paid,2674.82
+455,455,Credit Card,Paid,44619.14
+456,456,UPI,Paid,21236.69
+457,457,Credit Card,Refunded,0.0
+458,458,Debit Card,Paid,24785.88
+459,459,Debit Card,Paid,64766.42
+460,460,UPI,Paid,29453.62
+461,461,Credit Card,Paid,26722.88
+462,462,COD,Paid,53096.13
+463,463,UPI,Paid,6814.02
+464,464,Credit Card,Paid,23250.81
+465,465,COD,Paid,29440.51
+466,466,COD,Paid,32016.39
+467,467,Credit Card,Refunded,0.0
+468,468,Credit Card,Paid,12931.48
+469,469,Debit Card,Paid,63227.9
+470,470,Net Banking,Paid,36603.36
+471,471,Net Banking,Paid,38155.13
+472,472,Credit Card,Paid,53405.61
+473,473,Credit Card,Paid,42622.14
+474,474,Debit Card,Paid,2935.78
+475,475,Net Banking,Paid,58665.14
+476,476,Debit Card,Paid,38555.05
+477,477,COD,Refunded,0.0
+478,478,COD,Paid,3599.98
+479,479,Credit Card,Paid,74238.29
+480,480,Debit Card,Paid,65673.33
+481,481,UPI,Paid,64733.87
+482,482,COD,Paid,60985.72
+483,483,Net Banking,Paid,26622.0
+484,484,Credit Card,Paid,46403.26
+485,485,COD,Paid,42970.54
+486,486,Debit Card,Refunded,0.0
+487,487,COD,Refunded,0.0
+488,488,Net Banking,Paid,61230.98
+489,489,Credit Card,Refunded,0.0
+490,490,Debit Card,Paid,65022.87
+491,491,Net Banking,Paid,57229.78
+492,492,Net Banking,Paid,43518.2
+493,493,UPI,Paid,34173.38
+494,494,Debit Card,Paid,38913.2
+495,495,UPI,Paid,71293.93
+496,496,Net Banking,Paid,63613.97
+497,497,UPI,Paid,49978.71
+498,498,Credit Card,Refunded,0.0
+499,499,Debit Card,Refunded,0.0
+500,500,Net Banking,Paid,43556.06
+501,501,UPI,Paid,67114.52
+502,502,UPI,Refunded,0.0
+503,503,Net Banking,Paid,69742.75
+504,504,Credit Card,Paid,74391.95
+505,505,Debit Card,Refunded,0.0
+506,506,Debit Card,Paid,49266.8
+507,507,Net Banking,Paid,67833.12
+508,508,Credit Card,Paid,23260.44
+509,509,UPI,Paid,49333.65
+510,510,Credit Card,Paid,36022.1
+511,511,Debit Card,Paid,51158.71
+512,512,Credit Card,Paid,74117.54
+513,513,UPI,Paid,5776.71
+514,514,Credit Card,Refunded,0.0
+515,515,Credit Card,Paid,58122.81
+516,516,COD,Paid,74474.04
+517,517,Net Banking,Paid,1131.37
+518,518,Credit Card,Paid,54321.19
+519,519,Credit Card,Paid,46397.66
+520,520,UPI,Paid,67296.17
+521,521,Net Banking,Paid,54885.68
+522,522,UPI,Paid,59435.21
+523,523,COD,Paid,41728.05
+524,524,Debit Card,Paid,58533.24
+525,525,Net Banking,Paid,39072.31
+526,526,Credit Card,Paid,48639.65
+527,527,COD,Paid,29248.48
+528,528,Debit Card,Refunded,0.0
+529,529,COD,Refunded,0.0
+530,530,Net Banking,Paid,27723.23
+531,531,UPI,Paid,5937.89
+532,532,Net Banking,Refunded,0.0
+533,533,Net Banking,Paid,21843.34
+534,534,COD,Paid,52784.89
+535,535,Debit Card,Paid,46395.51
+536,536,Credit Card,Paid,38592.2
+537,537,UPI,Paid,24842.9
+538,538,Credit Card,Paid,52551.35
+539,539,UPI,Refunded,0.0
+540,540,Credit Card,Paid,46116.11
+541,541,UPI,Paid,1443.54
+542,542,COD,Paid,37482.76
+543,543,Debit Card,Paid,19813.9
+544,544,UPI,Paid,66537.9
+545,545,UPI,Paid,60629.53
+546,546,UPI,Paid,53568.08
+547,547,Net Banking,Paid,34412.23
+548,548,UPI,Paid,12932.66
+549,549,COD,Paid,50721.97
+550,550,Credit Card,Refunded,0.0
+551,551,Credit Card,Paid,35646.46
+552,552,COD,Refunded,0.0
+553,553,Debit Card,Paid,55679.6
+554,554,Debit Card,Paid,31511.12
+555,555,UPI,Paid,43079.43
+556,556,UPI,Paid,17127.29
+557,557,Debit Card,Paid,5635.02
+558,558,COD,Paid,63441.06
+559,559,COD,Paid,1093.7
+560,560,Debit Card,Paid,55598.41
+561,561,Credit Card,Refunded,0.0
+562,562,Credit Card,Paid,67583.03
+563,563,Credit Card,Paid,975.15
+564,564,UPI,Refunded,0.0
+565,565,Debit Card,Paid,608.92
+566,566,Net Banking,Refunded,0.0
+567,567,Credit Card,Refunded,0.0
+568,568,Credit Card,Paid,21346.98
+569,569,Net Banking,Refunded,0.0
+570,570,Credit Card,Paid,6825.23
+571,571,COD,Paid,61587.24
+572,572,Credit Card,Refunded,0.0
+573,573,Net Banking,Paid,19943.82
+574,574,Net Banking,Paid,62476.54
+575,575,Credit Card,Refunded,0.0
+576,576,UPI,Paid,57875.92
+577,577,UPI,Paid,33992.72
+578,578,Net Banking,Paid,27192.41
+579,579,UPI,Refunded,0.0
+580,580,COD,Paid,60665.97
+581,581,Credit Card,Refunded,0.0
+582,582,Net Banking,Refunded,0.0
+583,583,Credit Card,Paid,4146.82
+584,584,COD,Refunded,0.0
+585,585,UPI,Paid,41484.01
+586,586,Credit Card,Paid,9548.27
+587,587,UPI,Paid,15260.91
+588,588,UPI,Refunded,0.0
+589,589,Net Banking,Paid,74788.53
+590,590,Debit Card,Refunded,0.0
+591,591,Credit Card,Paid,3680.88
+592,592,Net Banking,Paid,32770.15
+593,593,Debit Card,Paid,29013.34
+594,594,Net Banking,Paid,68168.66
+595,595,Credit Card,Paid,3081.38
+596,596,COD,Paid,22485.33
+597,597,Credit Card,Paid,5042.94
+598,598,COD,Refunded,0.0
+599,599,UPI,Paid,47491.2
+600,600,COD,Paid,58752.72
+601,601,Debit Card,Paid,26130.54
+602,602,COD,Paid,20647.46
+603,603,Debit Card,Paid,2683.11
+604,604,Debit Card,Paid,60744.71
+605,605,Credit Card,Paid,44007.17
+606,606,COD,Paid,18965.35
+607,607,Credit Card,Refunded,0.0
+608,608,Debit Card,Paid,63564.63
+609,609,Debit Card,Paid,13619.48
+610,610,COD,Paid,2601.39
+611,611,Net Banking,Refunded,0.0
+612,612,UPI,Paid,23524.45
+613,613,COD,Paid,17830.44
+614,614,Credit Card,Refunded,0.0
+615,615,Debit Card,Paid,25886.55
+616,616,Credit Card,Paid,2132.51
+617,617,Debit Card,Paid,8763.58
+618,618,Net Banking,Refunded,0.0
+619,619,Credit Card,Paid,8026.9
+620,620,Net Banking,Paid,55060.23
+621,621,COD,Paid,24137.61
+622,622,Debit Card,Paid,66775.22
+623,623,Net Banking,Paid,50082.11
+624,624,Credit Card,Paid,55182.63
+625,625,COD,Paid,633.94
+626,626,COD,Paid,63881.39
+627,627,COD,Paid,14065.09
+628,628,Net Banking,Paid,48153.68
+629,629,Debit Card,Paid,25172.05
+630,630,UPI,Refunded,0.0
+631,631,Debit Card,Paid,50416.83
+632,632,UPI,Paid,1348.97
+633,633,UPI,Paid,19621.02
+634,634,Credit Card,Paid,29252.31
+635,635,COD,Paid,37234.61
+636,636,COD,Paid,8056.43
+637,637,Net Banking,Paid,56989.14
+638,638,UPI,Paid,60040.0
+639,639,Debit Card,Paid,19954.01
+640,640,UPI,Paid,66650.88
+641,641,Debit Card,Refunded,0.0
+642,642,UPI,Refunded,0.0
+643,643,Net Banking,Paid,70711.95
+644,644,Credit Card,Paid,4489.9
+645,645,COD,Paid,52441.15
+646,646,UPI,Paid,49714.54
+647,647,Net Banking,Paid,29771.21
+648,648,UPI,Paid,4560.61
+649,649,Net Banking,Paid,61880.35
+650,650,Debit Card,Paid,7725.52
+651,651,Net Banking,Paid,35781.01
+652,652,UPI,Paid,36937.71
+653,653,Net Banking,Paid,41037.39
+654,654,Net Banking,Paid,14400.43
+655,655,COD,Refunded,0.0
+656,656,UPI,Paid,11759.24
+657,657,Net Banking,Paid,50276.52
+658,658,Net Banking,Paid,44434.62
+659,659,Net Banking,Paid,31688.09
+660,660,UPI,Paid,66183.21
+661,661,COD,Paid,67756.9
+662,662,COD,Paid,67583.9
+663,663,Credit Card,Paid,9461.0
+664,664,Credit Card,Paid,72926.28
+665,665,Net Banking,Refunded,0.0
+666,666,COD,Paid,74796.56
+667,667,UPI,Paid,24321.34
+668,668,Debit Card,Paid,29413.39
+669,669,UPI,Refunded,0.0
+670,670,Net Banking,Paid,46917.82
+671,671,COD,Paid,31375.96
+672,672,UPI,Refunded,0.0
+673,673,COD,Paid,58576.08
+674,674,Net Banking,Paid,65903.07
+675,675,Debit Card,Paid,45867.68
+676,676,Net Banking,Paid,11217.02
+677,677,Credit Card,Refunded,0.0
+678,678,Debit Card,Refunded,0.0
+679,679,Debit Card,Paid,25671.02
+680,680,UPI,Refunded,0.0
+681,681,Net Banking,Refunded,0.0
+682,682,Net Banking,Paid,62023.84
+683,683,Credit Card,Paid,48593.83
+684,684,Debit Card,Paid,55700.39
+685,685,Debit Card,Paid,38887.59
+686,686,COD,Paid,38256.25
+687,687,Credit Card,Paid,2656.64
+688,688,Debit Card,Paid,19087.02
+689,689,Net Banking,Paid,15333.68
+690,690,UPI,Refunded,0.0
+691,691,Credit Card,Paid,28248.77
+692,692,Credit Card,Paid,44222.58
+693,693,Debit Card,Paid,56297.6
+694,694,COD,Paid,29299.14
+695,695,Credit Card,Refunded,0.0
+696,696,COD,Paid,15901.46
+697,697,UPI,Refunded,0.0
+698,698,COD,Paid,68407.9
+699,699,Debit Card,Paid,17170.87
+700,700,Net Banking,Paid,72543.32
+701,701,Credit Card,Paid,63943.17
+702,702,COD,Paid,23009.81
+703,703,Debit Card,Paid,44044.29
+704,704,Debit Card,Paid,48726.99
+705,705,Debit Card,Paid,8553.79
+706,706,Debit Card,Paid,24722.71
+707,707,UPI,Paid,11669.73
+708,708,Credit Card,Paid,30605.33
+709,709,Debit Card,Paid,2396.42
+710,710,UPI,Paid,68064.91
+711,711,Credit Card,Paid,53251.14
+712,712,COD,Paid,54627.97
+713,713,Debit Card,Refunded,0.0
+714,714,COD,Paid,22864.51
+715,715,Debit Card,Paid,22386.91
+716,716,Credit Card,Paid,60721.62
+717,717,Credit Card,Paid,67519.54
+718,718,Net Banking,Refunded,0.0
+719,719,Net Banking,Paid,28190.34
+720,720,COD,Refunded,0.0
+721,721,Credit Card,Paid,70850.42
+722,722,COD,Paid,9426.29
+723,723,Credit Card,Refunded,0.0
+724,724,COD,Paid,74429.92
+725,725,Credit Card,Refunded,0.0
+726,726,Credit Card,Paid,6520.45
+727,727,Debit Card,Paid,47770.17
+728,728,Credit Card,Paid,57208.9
+729,729,Credit Card,Paid,58998.21
+730,730,Net Banking,Paid,32811.5
+731,731,Credit Card,Paid,29057.07
+732,732,Debit Card,Paid,28296.05
+733,733,UPI,Paid,62575.54
+734,734,Debit Card,Paid,55153.44
+735,735,COD,Paid,10105.34
+736,736,Debit Card,Refunded,0.0
+737,737,COD,Paid,34466.51
+738,738,Credit Card,Paid,32808.06
+739,739,Credit Card,Paid,74712.35
+740,740,Net Banking,Refunded,0.0
+741,741,Credit Card,Paid,17517.16
+742,742,Credit Card,Paid,55188.71
+743,743,UPI,Paid,27811.06
+744,744,COD,Paid,65802.54
+745,745,UPI,Refunded,0.0
+746,746,UPI,Paid,62790.94
+747,747,Debit Card,Paid,33601.41
+748,748,UPI,Paid,52789.18
+749,749,COD,Paid,31854.92
+750,750,Net Banking,Paid,46898.43
+751,751,Debit Card,Paid,38613.07
+752,752,COD,Paid,58964.62
+753,753,Credit Card,Refunded,0.0
+754,754,UPI,Paid,52906.04
+755,755,Net Banking,Paid,37478.43
+756,756,UPI,Paid,17970.64
+757,757,Credit Card,Paid,62724.8
+758,758,UPI,Paid,58574.7
+759,759,Debit Card,Paid,48503.09
+760,760,Credit Card,Paid,35088.66
+761,761,Debit Card,Paid,63992.53
+762,762,UPI,Paid,55521.24
+763,763,Credit Card,Paid,63973.91
+764,764,COD,Paid,27135.79
+765,765,Debit Card,Paid,65946.43
+766,766,Net Banking,Paid,8980.48
+767,767,Net Banking,Paid,62760.27
+768,768,UPI,Paid,48839.06
+769,769,Credit Card,Paid,52364.66
+770,770,COD,Paid,31494.06
+771,771,Debit Card,Paid,33143.13
+772,772,Credit Card,Paid,2646.81
+773,773,Net Banking,Paid,69069.65
+774,774,Debit Card,Paid,3924.94
+775,775,COD,Paid,52990.33
+776,776,Debit Card,Refunded,0.0
+777,777,UPI,Paid,39471.19
+778,778,Debit Card,Paid,49797.64
+779,779,COD,Paid,50884.02
+780,780,Credit Card,Paid,4565.18
+781,781,Credit Card,Refunded,0.0
+782,782,Debit Card,Paid,56481.54
+783,783,Net Banking,Paid,4251.13
+784,784,Net Banking,Paid,61374.2
+785,785,Net Banking,Refunded,0.0
+786,786,UPI,Paid,9343.66
+787,787,COD,Paid,30556.25
+788,788,COD,Paid,62030.2
+789,789,Credit Card,Paid,23192.55
+790,790,Debit Card,Refunded,0.0
+791,791,Debit Card,Refunded,0.0
+792,792,Debit Card,Paid,57672.52
+793,793,Credit Card,Paid,34213.67
+794,794,Debit Card,Refunded,0.0
+795,795,UPI,Paid,39387.89
+796,796,Net Banking,Refunded,0.0
+797,797,UPI,Paid,19444.55
+798,798,Credit Card,Refunded,0.0
+799,799,UPI,Paid,25676.05
+800,800,Net Banking,Paid,62891.23
+801,801,Credit Card,Refunded,0.0
+802,802,COD,Paid,823.15
+803,803,COD,Paid,62991.8
+804,804,COD,Paid,69126.59
+805,805,Net Banking,Paid,54921.85
+806,806,COD,Refunded,0.0
+807,807,Credit Card,Paid,31690.52
+808,808,Debit Card,Paid,30141.31
+809,809,COD,Paid,60457.36
+810,810,COD,Paid,66539.55
+811,811,Credit Card,Refunded,0.0
+812,812,Debit Card,Paid,16123.6
+813,813,Credit Card,Paid,10384.04
+814,814,UPI,Paid,40915.62
+815,815,COD,Paid,26741.72
+816,816,COD,Paid,53404.21
+817,817,UPI,Paid,65872.05
+818,818,UPI,Paid,8432.05
+819,819,Credit Card,Paid,4717.06
+820,820,UPI,Paid,51412.58
+821,821,COD,Paid,58934.63
+822,822,COD,Paid,27221.84
+823,823,COD,Refunded,0.0
+824,824,Debit Card,Paid,18200.86
+825,825,Net Banking,Refunded,0.0
+826,826,Debit Card,Refunded,0.0
+827,827,Credit Card,Paid,4508.26
+828,828,Net Banking,Refunded,0.0
+829,829,Debit Card,Paid,68405.74
+830,830,Credit Card,Paid,44334.71
+831,831,Net Banking,Paid,54506.13
+832,832,Credit Card,Paid,73767.27
+833,833,Net Banking,Paid,38781.59
+834,834,COD,Paid,41966.6
+835,835,Credit Card,Paid,920.56
+836,836,UPI,Paid,11950.9
+837,837,Debit Card,Paid,69962.45
+838,838,UPI,Paid,59348.16
+839,839,Credit Card,Paid,24180.5
+840,840,Net Banking,Paid,5579.15
+841,841,Credit Card,Paid,40509.18
+842,842,Debit Card,Paid,49918.42
+843,843,Net Banking,Paid,71297.97
+844,844,UPI,Refunded,0.0
+845,845,COD,Paid,50335.92
+846,846,Debit Card,Paid,18665.12
+847,847,Net Banking,Refunded,0.0
+848,848,COD,Paid,40747.68
+849,849,Net Banking,Paid,28434.37
+850,850,Credit Card,Refunded,0.0
+851,851,Credit Card,Refunded,0.0
+852,852,UPI,Paid,40579.12
+853,853,Net Banking,Paid,50439.97
+854,854,Net Banking,Refunded,0.0
+855,855,Credit Card,Paid,61348.2
+856,856,UPI,Paid,34712.28
+857,857,COD,Paid,4542.97
+858,858,Debit Card,Paid,43334.69
+859,859,Net Banking,Paid,29408.43
+860,860,COD,Paid,1758.38
+861,861,COD,Paid,48285.99
+862,862,COD,Paid,52715.71
+863,863,COD,Paid,22092.83
+864,864,Net Banking,Refunded,0.0
+865,865,Credit Card,Paid,61748.12
+866,866,COD,Paid,16880.0
+867,867,Debit Card,Paid,72030.0
+868,868,UPI,Paid,41737.55
+869,869,COD,Paid,874.72
+870,870,Debit Card,Paid,71049.96
+871,871,COD,Paid,31242.76
+872,872,Debit Card,Paid,12491.1
+873,873,COD,Paid,9039.38
+874,874,COD,Refunded,0.0
+875,875,UPI,Paid,48528.25
+876,876,Net Banking,Paid,7816.08
+877,877,Credit Card,Paid,27106.81
+878,878,Credit Card,Paid,21742.72
+879,879,Debit Card,Paid,36696.66
+880,880,Debit Card,Paid,44020.66
+881,881,Debit Card,Paid,71920.09
+882,882,Net Banking,Paid,59031.68
+883,883,Debit Card,Paid,63088.2
+884,884,Debit Card,Paid,34982.2
+885,885,COD,Paid,41599.55
+886,886,Credit Card,Refunded,0.0
+887,887,UPI,Paid,15134.18
+888,888,COD,Paid,6117.3
+889,889,Net Banking,Paid,2823.97
+890,890,COD,Refunded,0.0
+891,891,Net Banking,Refunded,0.0
+892,892,Credit Card,Paid,58252.19
+893,893,Credit Card,Refunded,0.0
+894,894,Debit Card,Paid,37833.68
+895,895,COD,Paid,1289.08
+896,896,Net Banking,Paid,12855.34
+897,897,Credit Card,Refunded,0.0
+898,898,UPI,Refunded,0.0
+899,899,Debit Card,Paid,57229.69
+900,900,COD,Paid,17934.39
+901,901,UPI,Refunded,0.0
+902,902,COD,Paid,73553.94
+903,903,Debit Card,Refunded,0.0
+904,904,Net Banking,Paid,41054.08
+905,905,UPI,Refunded,0.0
+906,906,Credit Card,Refunded,0.0
+907,907,Debit Card,Paid,30735.24
+908,908,UPI,Refunded,0.0
+909,909,Credit Card,Paid,66211.55
+910,910,Credit Card,Paid,38833.32
+911,911,UPI,Paid,12223.12
+912,912,UPI,Paid,17660.8
+913,913,COD,Paid,50804.59
+914,914,Credit Card,Paid,48720.81
+915,915,Credit Card,Paid,10027.44
+916,916,Credit Card,Refunded,0.0
+917,917,COD,Refunded,0.0
+918,918,UPI,Paid,45152.14
+919,919,UPI,Refunded,0.0
+920,920,Net Banking,Refunded,0.0
+921,921,Credit Card,Paid,16842.6
+922,922,COD,Paid,61623.76
+923,923,Net Banking,Paid,12995.27
+924,924,Net Banking,Paid,44499.4
+925,925,COD,Paid,8588.47
+926,926,UPI,Paid,31774.73
+927,927,UPI,Paid,35952.25
+928,928,Net Banking,Paid,37998.03
+929,929,UPI,Paid,10209.5
+930,930,Net Banking,Paid,51052.67
+931,931,Net Banking,Paid,65674.41
+932,932,Net Banking,Paid,70412.41
+933,933,COD,Paid,44384.08
+934,934,Credit Card,Paid,32198.96
+935,935,Net Banking,Refunded,0.0
+936,936,UPI,Paid,14582.07
+937,937,Net Banking,Paid,39429.28
+938,938,Net Banking,Paid,15803.69
+939,939,COD,Paid,8440.45
+940,940,COD,Paid,19967.07
+941,941,Net Banking,Refunded,0.0
+942,942,COD,Paid,15675.18
+943,943,Net Banking,Paid,13814.61
+944,944,Net Banking,Paid,74143.87
+945,945,UPI,Refunded,0.0
+946,946,Credit Card,Paid,17617.96
+947,947,Debit Card,Paid,16477.13
+948,948,UPI,Paid,46244.89
+949,949,UPI,Paid,29488.22
+950,950,UPI,Paid,35639.32
+951,951,COD,Paid,20100.35
+952,952,Net Banking,Refunded,0.0
+953,953,COD,Paid,49385.05
+954,954,Net Banking,Refunded,0.0
+955,955,COD,Refunded,0.0
+956,956,COD,Paid,15008.61
+957,957,UPI,Paid,52534.51
+958,958,Credit Card,Paid,18324.62
+959,959,Debit Card,Paid,74762.88
+960,960,COD,Paid,29938.16
+961,961,UPI,Paid,55400.95
+962,962,COD,Refunded,0.0
+963,963,Credit Card,Paid,26386.89
+964,964,Net Banking,Paid,72247.76
+965,965,COD,Paid,846.53
+966,966,Debit Card,Paid,42117.99
+967,967,COD,Refunded,0.0
+968,968,Net Banking,Paid,19135.54
+969,969,Debit Card,Paid,36530.43
+970,970,COD,Paid,34684.21
+971,971,Net Banking,Paid,36406.78
+972,972,Credit Card,Paid,59254.87
+973,973,COD,Paid,31225.73
+974,974,Debit Card,Paid,52710.98
+975,975,Debit Card,Paid,30220.33
+976,976,Debit Card,Paid,41814.09
+977,977,Credit Card,Paid,16783.18
+978,978,Net Banking,Refunded,0.0
+979,979,Debit Card,Paid,15375.16
+980,980,COD,Refunded,0.0
+981,981,UPI,Paid,12121.67
+982,982,UPI,Paid,71705.59
+983,983,Net Banking,Refunded,0.0
+984,984,COD,Paid,46739.73
+985,985,COD,Refunded,0.0
+986,986,Credit Card,Paid,30142.02
+987,987,COD,Paid,39667.29
+988,988,Credit Card,Paid,37934.4
+989,989,Net Banking,Paid,73249.79
+990,990,Credit Card,Paid,51846.19
+991,991,COD,Paid,43785.11
+992,992,Debit Card,Paid,14442.86
+993,993,Credit Card,Paid,71910.25
+994,994,Debit Card,Paid,32083.74
+995,995,Credit Card,Paid,64147.29
+996,996,Credit Card,Paid,10269.87
+997,997,COD,Paid,54200.75
+998,998,Credit Card,Paid,64295.0
+999,999,Net Banking,Paid,60522.29
+1000,1000,COD,Refunded,0.0
+1001,1001,Debit Card,Paid,54181.74
+1002,1002,Net Banking,Paid,42379.31
+1003,1003,Debit Card,Paid,51945.47
+1004,1004,Debit Card,Paid,63003.39
+1005,1005,Debit Card,Paid,27391.67
+1006,1006,COD,Paid,1977.73
+1007,1007,COD,Paid,43475.6
+1008,1008,Debit Card,Paid,73463.3
+1009,1009,Net Banking,Paid,38528.12
+1010,1010,Credit Card,Paid,28889.79
+1011,1011,Net Banking,Refunded,0.0
+1012,1012,UPI,Paid,46117.11
+1013,1013,Debit Card,Paid,12568.96
+1014,1014,Net Banking,Paid,22206.05
+1015,1015,Debit Card,Paid,66633.04
+1016,1016,Net Banking,Refunded,0.0
+1017,1017,Credit Card,Paid,14199.52
+1018,1018,UPI,Paid,19247.7
+1019,1019,UPI,Paid,12934.83
+1020,1020,Net Banking,Paid,41358.31
+1021,1021,Debit Card,Paid,57492.23
+1022,1022,Net Banking,Paid,12067.94
+1023,1023,Net Banking,Paid,17587.02
+1024,1024,Credit Card,Paid,9917.67
+1025,1025,Debit Card,Paid,3119.05
+1026,1026,Debit Card,Refunded,0.0
+1027,1027,COD,Refunded,0.0
+1028,1028,COD,Paid,44516.9
+1029,1029,Debit Card,Paid,39497.76
+1030,1030,UPI,Paid,36383.05
+1031,1031,Credit Card,Paid,23436.18
+1032,1032,Credit Card,Paid,1286.41
+1033,1033,Net Banking,Paid,21863.79
+1034,1034,Net Banking,Paid,36041.5
+1035,1035,COD,Paid,44976.78
+1036,1036,Net Banking,Refunded,0.0
+1037,1037,Net Banking,Paid,19117.26
+1038,1038,Credit Card,Paid,16934.14
+1039,1039,Debit Card,Refunded,0.0
+1040,1040,Debit Card,Paid,48810.05
+1041,1041,Credit Card,Paid,14506.05
+1042,1042,Net Banking,Paid,8721.55
+1043,1043,Debit Card,Paid,52685.21
+1044,1044,UPI,Refunded,0.0
+1045,1045,Credit Card,Paid,72938.78
+1046,1046,UPI,Paid,33162.04
+1047,1047,Net Banking,Paid,1597.0
+1048,1048,Debit Card,Paid,59036.54
+1049,1049,UPI,Paid,52421.64
+1050,1050,Net Banking,Paid,71397.48
+1051,1051,Debit Card,Paid,40967.8
+1052,1052,Credit Card,Paid,62204.78
+1053,1053,UPI,Paid,57956.29
+1054,1054,COD,Paid,34832.18
+1055,1055,Debit Card,Paid,73667.63
+1056,1056,COD,Paid,12316.55
+1057,1057,Debit Card,Paid,9599.54
+1058,1058,Credit Card,Paid,27351.79
+1059,1059,UPI,Paid,18079.45
+1060,1060,Net Banking,Paid,59682.08
+1061,1061,Net Banking,Paid,1165.27
+1062,1062,UPI,Paid,44917.82
+1063,1063,COD,Paid,12248.53
+1064,1064,UPI,Refunded,0.0
+1065,1065,COD,Paid,26986.07
+1066,1066,COD,Paid,9874.15
+1067,1067,Net Banking,Paid,56873.97
+1068,1068,Debit Card,Paid,14875.91
+1069,1069,Net Banking,Refunded,0.0
+1070,1070,Net Banking,Paid,33093.75
+1071,1071,Debit Card,Paid,42719.28
+1072,1072,COD,Refunded,0.0
+1073,1073,Net Banking,Paid,12445.58
+1074,1074,Net Banking,Paid,61546.68
+1075,1075,Credit Card,Paid,58305.88
+1076,1076,COD,Paid,46670.23
+1077,1077,COD,Paid,24391.71
+1078,1078,COD,Paid,14645.27
+1079,1079,Debit Card,Paid,46171.42
+1080,1080,UPI,Paid,7671.09
+1081,1081,UPI,Paid,13808.59
+1082,1082,Net Banking,Paid,14775.44
+1083,1083,COD,Paid,36998.27
+1084,1084,UPI,Paid,4156.88
+1085,1085,Net Banking,Paid,69800.72
+1086,1086,Debit Card,Paid,35370.41
+1087,1087,Debit Card,Refunded,0.0
+1088,1088,COD,Paid,4843.35
+1089,1089,UPI,Refunded,0.0
+1090,1090,Credit Card,Paid,72063.71
+1091,1091,Credit Card,Paid,29207.17
+1092,1092,COD,Paid,47086.72
+1093,1093,COD,Paid,56085.07
+1094,1094,Net Banking,Paid,50749.7
+1095,1095,Net Banking,Paid,12927.29
+1096,1096,COD,Paid,25644.71
+1097,1097,COD,Refunded,0.0
+1098,1098,Net Banking,Paid,63441.62
+1099,1099,COD,Paid,24597.09
+1100,1100,Debit Card,Paid,28442.2
+1101,1101,Net Banking,Paid,72143.06
+1102,1102,COD,Refunded,0.0
+1103,1103,Debit Card,Refunded,0.0
+1104,1104,Debit Card,Paid,22874.88
+1105,1105,Debit Card,Refunded,0.0
+1106,1106,COD,Paid,38589.73
+1107,1107,Credit Card,Paid,7524.39
+1108,1108,Credit Card,Refunded,0.0
+1109,1109,COD,Paid,19590.17
+1110,1110,UPI,Paid,42895.34
+1111,1111,Net Banking,Paid,24689.56
+1112,1112,UPI,Paid,52862.17
+1113,1113,COD,Paid,48347.97
+1114,1114,Debit Card,Paid,6346.57
+1115,1115,UPI,Paid,66044.54
+1116,1116,COD,Paid,17390.47
+1117,1117,UPI,Paid,47724.59
+1118,1118,COD,Paid,39566.56
+1119,1119,Credit Card,Paid,24848.96
+1120,1120,Net Banking,Refunded,0.0
+1121,1121,Credit Card,Paid,44837.35
+1122,1122,Credit Card,Paid,22088.84
+1123,1123,UPI,Paid,6649.61
+1124,1124,COD,Paid,30239.75
+1125,1125,Credit Card,Paid,58149.97
+1126,1126,COD,Paid,42167.57
+1127,1127,COD,Refunded,0.0
+1128,1128,Net Banking,Paid,18552.47
+1129,1129,UPI,Paid,51512.98
+1130,1130,Credit Card,Paid,31311.86
+1131,1131,Debit Card,Paid,26167.11
+1132,1132,Net Banking,Paid,74080.07
+1133,1133,Credit Card,Paid,11363.48
+1134,1134,UPI,Paid,51559.26
+1135,1135,COD,Paid,55598.83
+1136,1136,UPI,Refunded,0.0
+1137,1137,Net Banking,Paid,52187.74
+1138,1138,COD,Paid,2194.73
+1139,1139,Debit Card,Paid,15683.2
+1140,1140,Credit Card,Paid,36485.46
+1141,1141,COD,Paid,52557.26
+1142,1142,UPI,Paid,39746.53
+1143,1143,Debit Card,Paid,15451.86
+1144,1144,UPI,Refunded,0.0
+1145,1145,Debit Card,Paid,49697.78
+1146,1146,Net Banking,Refunded,0.0
+1147,1147,UPI,Paid,73494.57
+1148,1148,UPI,Paid,36607.33
+1149,1149,COD,Refunded,0.0
+1150,1150,COD,Paid,2100.89
+1151,1151,Credit Card,Paid,25350.94
+1152,1152,Debit Card,Paid,26335.1
+1153,1153,Debit Card,Refunded,0.0
+1154,1154,UPI,Refunded,0.0
+1155,1155,Debit Card,Paid,71209.17
+1156,1156,Net Banking,Paid,49441.42
+1157,1157,Credit Card,Paid,72065.12
+1158,1158,Debit Card,Paid,18406.88
+1159,1159,Credit Card,Paid,25031.71
+1160,1160,Credit Card,Paid,10823.95
+1161,1161,COD,Paid,23520.38
+1162,1162,Credit Card,Refunded,0.0
+1163,1163,Debit Card,Refunded,0.0
+1164,1164,UPI,Refunded,0.0
+1165,1165,UPI,Refunded,0.0
+1166,1166,Net Banking,Refunded,0.0
+1167,1167,Debit Card,Refunded,0.0
+1168,1168,Credit Card,Paid,58543.54
+1169,1169,Debit Card,Paid,57302.34
+1170,1170,Credit Card,Paid,42744.71
+1171,1171,Net Banking,Paid,51709.65
+1172,1172,Debit Card,Paid,37923.18
+1173,1173,Credit Card,Paid,63983.64
+1174,1174,UPI,Paid,14897.86
+1175,1175,Credit Card,Paid,71289.75
+1176,1176,Net Banking,Paid,15739.88
+1177,1177,Net Banking,Paid,37000.75
+1178,1178,COD,Paid,32352.9
+1179,1179,Net Banking,Paid,61912.47
+1180,1180,COD,Paid,70465.87
+1181,1181,UPI,Paid,48283.84
+1182,1182,UPI,Paid,8644.06
+1183,1183,UPI,Paid,39143.35
+1184,1184,UPI,Paid,29361.14
+1185,1185,Debit Card,Paid,22192.86
+1186,1186,Net Banking,Paid,62157.77
+1187,1187,COD,Paid,46178.5
+1188,1188,UPI,Paid,35036.63
+1189,1189,COD,Paid,37799.01
+1190,1190,Debit Card,Paid,41207.33
+1191,1191,Credit Card,Paid,2355.95
+1192,1192,Credit Card,Paid,7218.38
+1193,1193,Net Banking,Paid,55128.04
+1194,1194,Net Banking,Paid,27539.28
+1195,1195,Credit Card,Paid,59434.46
+1196,1196,Credit Card,Paid,41500.77
+1197,1197,Credit Card,Paid,42629.12
+1198,1198,UPI,Paid,65226.98
+1199,1199,Net Banking,Paid,23450.63
+1200,1200,Credit Card,Paid,47170.74
+1201,1201,UPI,Paid,763.2
+1202,1202,UPI,Paid,37573.26
+1203,1203,COD,Paid,66261.37
+1204,1204,UPI,Paid,35940.54
+1205,1205,COD,Paid,45207.61
+1206,1206,Credit Card,Paid,46672.57
+1207,1207,Debit Card,Paid,14270.58
+1208,1208,COD,Paid,11330.39
+1209,1209,UPI,Refunded,0.0
+1210,1210,Debit Card,Paid,31563.29
+1211,1211,COD,Paid,49738.88
+1212,1212,COD,Paid,13717.74
+1213,1213,Debit Card,Paid,69895.25
+1214,1214,UPI,Paid,27958.42
+1215,1215,Debit Card,Paid,32335.63
+1216,1216,Debit Card,Paid,10523.66
+1217,1217,Credit Card,Paid,39765.43
+1218,1218,COD,Paid,4834.75
+1219,1219,Debit Card,Paid,36532.89
+1220,1220,COD,Paid,45858.92
+1221,1221,Credit Card,Paid,74629.31
+1222,1222,Net Banking,Paid,42416.26
+1223,1223,Credit Card,Refunded,0.0
+1224,1224,UPI,Paid,22141.36
+1225,1225,Credit Card,Paid,35133.98
+1226,1226,Debit Card,Paid,74924.53
+1227,1227,UPI,Paid,42250.96
+1228,1228,UPI,Paid,15488.44
+1229,1229,UPI,Paid,22871.16
+1230,1230,COD,Paid,51594.77
+1231,1231,Credit Card,Refunded,0.0
+1232,1232,Net Banking,Refunded,0.0
+1233,1233,Net Banking,Paid,59895.45
+1234,1234,COD,Refunded,0.0
+1235,1235,UPI,Paid,34954.02
+1236,1236,Debit Card,Paid,22801.11
+1237,1237,Debit Card,Paid,40423.47
+1238,1238,UPI,Paid,5432.87
+1239,1239,Credit Card,Paid,73779.6
+1240,1240,UPI,Paid,45623.84
+1241,1241,UPI,Refunded,0.0
+1242,1242,Credit Card,Paid,31333.28
+1243,1243,Credit Card,Refunded,0.0
+1244,1244,UPI,Paid,23022.71
+1245,1245,COD,Paid,15556.33
+1246,1246,Credit Card,Refunded,0.0
+1247,1247,COD,Paid,25838.63
+1248,1248,UPI,Paid,58277.22
+1249,1249,UPI,Paid,50915.44
+1250,1250,UPI,Refunded,0.0
+1251,1251,COD,Paid,23668.11
+1252,1252,UPI,Refunded,0.0
+1253,1253,UPI,Paid,57580.42
+1254,1254,Credit Card,Paid,57007.79
+1255,1255,COD,Paid,15441.39
+1256,1256,Debit Card,Paid,58072.64
+1257,1257,COD,Paid,12233.45
+1258,1258,Debit Card,Paid,38797.52
+1259,1259,Debit Card,Paid,24227.13
+1260,1260,COD,Paid,18739.47
+1261,1261,UPI,Paid,40772.99
+1262,1262,Net Banking,Paid,67795.28
+1263,1263,COD,Paid,6915.91
+1264,1264,Net Banking,Paid,47395.57
+1265,1265,Credit Card,Paid,26994.01
+1266,1266,UPI,Paid,57000.99
+1267,1267,UPI,Paid,57449.91
+1268,1268,Net Banking,Paid,35386.55
+1269,1269,COD,Paid,17761.22
+1270,1270,Debit Card,Paid,68508.19
+1271,1271,Net Banking,Paid,34269.59
+1272,1272,Credit Card,Paid,26682.34
+1273,1273,Credit Card,Paid,57711.64
+1274,1274,UPI,Paid,8168.45
+1275,1275,Debit Card,Paid,41933.16
+1276,1276,Credit Card,Paid,34842.63
+1277,1277,Net Banking,Paid,18654.98
+1278,1278,COD,Paid,5421.47
+1279,1279,Debit Card,Paid,58931.39
+1280,1280,UPI,Paid,52212.92
+1281,1281,Net Banking,Paid,69849.31
+1282,1282,COD,Paid,44616.15
+1283,1283,Net Banking,Paid,61740.72
+1284,1284,COD,Paid,45070.31
+1285,1285,UPI,Paid,61580.0
+1286,1286,COD,Paid,16712.08
+1287,1287,Credit Card,Paid,47891.9
+1288,1288,Net Banking,Paid,11616.62
+1289,1289,Debit Card,Paid,43555.89
+1290,1290,Debit Card,Refunded,0.0
+1291,1291,UPI,Refunded,0.0
+1292,1292,Net Banking,Refunded,0.0
+1293,1293,COD,Paid,64011.64
+1294,1294,Debit Card,Paid,562.83
+1295,1295,Credit Card,Refunded,0.0
+1296,1296,Debit Card,Paid,52815.53
+1297,1297,COD,Paid,29017.83
+1298,1298,Credit Card,Paid,49855.32
+1299,1299,Net Banking,Refunded,0.0
+1300,1300,Credit Card,Refunded,0.0
+1301,1301,Credit Card,Paid,1364.41
+1302,1302,Credit Card,Paid,66424.21
+1303,1303,Net Banking,Paid,10722.91
+1304,1304,Credit Card,Paid,45530.0
+1305,1305,Net Banking,Paid,38451.41
+1306,1306,COD,Paid,26970.39
+1307,1307,Credit Card,Refunded,0.0
+1308,1308,COD,Paid,37878.8
+1309,1309,COD,Refunded,0.0
+1310,1310,Net Banking,Paid,53013.75
+1311,1311,COD,Paid,6464.7
+1312,1312,UPI,Paid,58525.8
+1313,1313,Net Banking,Paid,66798.7
+1314,1314,UPI,Refunded,0.0
+1315,1315,Debit Card,Paid,47709.73
+1316,1316,UPI,Paid,4431.68
+1317,1317,COD,Refunded,0.0
+1318,1318,Debit Card,Paid,25197.79
+1319,1319,COD,Paid,12979.36
+1320,1320,Debit Card,Paid,23153.28
+1321,1321,COD,Paid,47382.85
+1322,1322,COD,Paid,49395.83
+1323,1323,COD,Paid,21867.77
+1324,1324,Credit Card,Paid,63932.67
+1325,1325,UPI,Refunded,0.0
+1326,1326,COD,Paid,8810.43
+1327,1327,Credit Card,Paid,11759.6
+1328,1328,Credit Card,Paid,58798.31
+1329,1329,UPI,Paid,64720.07
+1330,1330,Net Banking,Refunded,0.0
+1331,1331,Credit Card,Paid,74522.13
+1332,1332,Credit Card,Paid,33293.78
+1333,1333,Debit Card,Paid,55209.9
+1334,1334,Net Banking,Paid,61555.06
+1335,1335,COD,Paid,35979.28
+1336,1336,Net Banking,Paid,28795.16
+1337,1337,UPI,Refunded,0.0
+1338,1338,Debit Card,Paid,69578.08
+1339,1339,COD,Paid,51374.29
+1340,1340,COD,Refunded,0.0
+1341,1341,Debit Card,Paid,64447.5
+1342,1342,Net Banking,Paid,19523.12
+1343,1343,COD,Paid,50809.19
+1344,1344,Credit Card,Paid,15021.96
+1345,1345,UPI,Paid,41297.14
+1346,1346,Net Banking,Paid,31138.03
+1347,1347,Credit Card,Paid,16846.52
+1348,1348,COD,Paid,2265.69
+1349,1349,COD,Paid,67100.54
+1350,1350,UPI,Refunded,0.0
+1351,1351,COD,Paid,10178.09
+1352,1352,Debit Card,Paid,67252.12
+1353,1353,Net Banking,Refunded,0.0
+1354,1354,Debit Card,Paid,57817.26
+1355,1355,UPI,Paid,12566.47
+1356,1356,Debit Card,Refunded,0.0
+1357,1357,Credit Card,Paid,13755.75
+1358,1358,UPI,Paid,29751.27
+1359,1359,COD,Paid,40777.1
+1360,1360,Debit Card,Paid,8415.6
+1361,1361,Debit Card,Paid,3097.14
+1362,1362,Credit Card,Refunded,0.0
+1363,1363,Net Banking,Refunded,0.0
+1364,1364,Net Banking,Paid,11794.76
+1365,1365,Net Banking,Paid,775.93
+1366,1366,UPI,Refunded,0.0
+1367,1367,Net Banking,Paid,17325.59
+1368,1368,Debit Card,Refunded,0.0
+1369,1369,UPI,Paid,51296.76
+1370,1370,UPI,Refunded,0.0
+1371,1371,Credit Card,Paid,57153.75
+1372,1372,Credit Card,Refunded,0.0
+1373,1373,Debit Card,Refunded,0.0
+1374,1374,Credit Card,Paid,6822.26
+1375,1375,COD,Paid,3159.52
+1376,1376,COD,Paid,36947.83
+1377,1377,Net Banking,Paid,23425.95
+1378,1378,UPI,Paid,3259.68
+1379,1379,COD,Paid,9304.94
+1380,1380,COD,Refunded,0.0
+1381,1381,UPI,Paid,55708.34
+1382,1382,UPI,Paid,55291.75
+1383,1383,Credit Card,Paid,68084.83
+1384,1384,UPI,Paid,48834.59
+1385,1385,COD,Paid,61645.07
+1386,1386,UPI,Paid,62733.74
+1387,1387,Credit Card,Paid,37537.19
+1388,1388,Net Banking,Paid,60431.79
+1389,1389,COD,Paid,9499.78
+1390,1390,Credit Card,Refunded,0.0
+1391,1391,UPI,Paid,3896.2
+1392,1392,Credit Card,Paid,20905.06
+1393,1393,Credit Card,Paid,28059.59
+1394,1394,COD,Paid,3532.07
+1395,1395,Net Banking,Paid,58435.79
+1396,1396,UPI,Paid,973.04
+1397,1397,Net Banking,Refunded,0.0
+1398,1398,Credit Card,Paid,60652.18
+1399,1399,Net Banking,Paid,11160.05
+1400,1400,UPI,Paid,18324.41
+1401,1401,UPI,Paid,13910.03
+1402,1402,Net Banking,Paid,62073.03
+1403,1403,COD,Paid,42049.43
+1404,1404,COD,Refunded,0.0
+1405,1405,Credit Card,Paid,16836.07
+1406,1406,Credit Card,Paid,4453.64
+1407,1407,Net Banking,Refunded,0.0
+1408,1408,UPI,Refunded,0.0
+1409,1409,Debit Card,Paid,27632.38
+1410,1410,Net Banking,Refunded,0.0
+1411,1411,COD,Paid,8279.37
+1412,1412,COD,Paid,12274.4
+1413,1413,Net Banking,Paid,5779.03
+1414,1414,Debit Card,Paid,43692.25
+1415,1415,UPI,Paid,58533.66
+1416,1416,Net Banking,Refunded,0.0
+1417,1417,UPI,Paid,5977.96
+1418,1418,Net Banking,Refunded,0.0
+1419,1419,Credit Card,Paid,29356.11
+1420,1420,Debit Card,Paid,27214.97
+1421,1421,Debit Card,Paid,2891.05
+1422,1422,Net Banking,Paid,8777.64
+1423,1423,Debit Card,Paid,57145.3
+1424,1424,COD,Paid,12180.72
+1425,1425,Credit Card,Paid,43570.05
+1426,1426,Credit Card,Paid,31171.36
+1427,1427,UPI,Paid,35774.93
+1428,1428,Credit Card,Refunded,0.0
+1429,1429,COD,Paid,32851.53
+1430,1430,Net Banking,Refunded,0.0
+1431,1431,COD,Paid,3484.37
+1432,1432,UPI,Paid,32214.47
+1433,1433,UPI,Paid,37398.74
+1434,1434,Credit Card,Refunded,0.0
+1435,1435,UPI,Paid,22536.39
+1436,1436,Net Banking,Paid,36243.83
+1437,1437,Net Banking,Paid,56172.86
+1438,1438,Net Banking,Refunded,0.0
+1439,1439,Net Banking,Paid,59344.47
+1440,1440,UPI,Refunded,0.0
+1441,1441,UPI,Paid,67060.87
+1442,1442,COD,Paid,32229.72
+1443,1443,UPI,Paid,43354.59
+1444,1444,UPI,Paid,66123.12
+1445,1445,UPI,Paid,70926.51
+1446,1446,UPI,Paid,29030.15
+1447,1447,UPI,Paid,27799.26
+1448,1448,Debit Card,Paid,53345.62
+1449,1449,COD,Paid,40702.72
+1450,1450,Credit Card,Paid,16129.65
+1451,1451,Net Banking,Paid,26777.02
+1452,1452,Net Banking,Paid,4557.27
+1453,1453,Net Banking,Refunded,0.0
+1454,1454,Debit Card,Refunded,0.0
+1455,1455,UPI,Paid,46760.87
+1456,1456,UPI,Paid,66946.79
+1457,1457,UPI,Paid,67396.97
+1458,1458,Credit Card,Paid,12775.08
+1459,1459,UPI,Paid,11712.11
+1460,1460,Credit Card,Paid,31531.98
+1461,1461,UPI,Paid,26329.17
+1462,1462,Credit Card,Paid,14585.02
+1463,1463,Debit Card,Paid,48528.07
+1464,1464,COD,Paid,48630.82
+1465,1465,Net Banking,Refunded,0.0
+1466,1466,Debit Card,Paid,23154.13
+1467,1467,Debit Card,Paid,59300.44
+1468,1468,Debit Card,Paid,57846.36
+1469,1469,Credit Card,Paid,34466.53
+1470,1470,Credit Card,Paid,40381.09
+1471,1471,Credit Card,Paid,52118.02
+1472,1472,Debit Card,Paid,18223.95
+1473,1473,Credit Card,Paid,9922.28
+1474,1474,Debit Card,Paid,42405.3
+1475,1475,Credit Card,Paid,11521.84
+1476,1476,Net Banking,Refunded,0.0
+1477,1477,Debit Card,Refunded,0.0
+1478,1478,COD,Paid,819.93
+1479,1479,Debit Card,Paid,48719.67
+1480,1480,Credit Card,Paid,73561.39
+1481,1481,Debit Card,Refunded,0.0
+1482,1482,UPI,Paid,8867.51
+1483,1483,UPI,Paid,51011.62
+1484,1484,Debit Card,Paid,46505.39
+1485,1485,Credit Card,Paid,24814.3
+1486,1486,Debit Card,Paid,39719.32
+1487,1487,Net Banking,Paid,2179.87
+1488,1488,COD,Paid,50531.05
+1489,1489,COD,Paid,14986.53
+1490,1490,Debit Card,Refunded,0.0
+1491,1491,Debit Card,Refunded,0.0
+1492,1492,Debit Card,Paid,28275.92
+1493,1493,UPI,Refunded,0.0
+1494,1494,Net Banking,Paid,54725.08
+1495,1495,Net Banking,Paid,22003.23
+1496,1496,COD,Paid,67283.95
+1497,1497,Net Banking,Paid,6912.81
+1498,1498,COD,Paid,74004.56
+1499,1499,Debit Card,Paid,28495.04
+1500,1500,COD,Paid,13529.53
+1501,1501,Net Banking,Paid,68657.97
+1502,1502,Debit Card,Paid,41763.09
+1503,1503,Net Banking,Paid,23141.62
+1504,1504,Debit Card,Paid,2499.58
+1505,1505,Net Banking,Refunded,0.0
+1506,1506,Net Banking,Refunded,0.0
+1507,1507,Credit Card,Paid,37145.54
+1508,1508,UPI,Paid,9391.92
+1509,1509,COD,Paid,56044.64
+1510,1510,Net Banking,Paid,65191.77
+1511,1511,COD,Paid,61461.92
+1512,1512,UPI,Paid,63473.37
+1513,1513,Credit Card,Refunded,0.0
+1514,1514,Net Banking,Paid,12666.51
+1515,1515,Debit Card,Paid,68451.79
+1516,1516,COD,Refunded,0.0
+1517,1517,UPI,Paid,57599.96
+1518,1518,Debit Card,Paid,56570.82
+1519,1519,Debit Card,Paid,60090.85
+1520,1520,Credit Card,Paid,40314.31
+1521,1521,Net Banking,Paid,10702.73
+1522,1522,UPI,Refunded,0.0
+1523,1523,Credit Card,Paid,12014.34
+1524,1524,COD,Refunded,0.0
+1525,1525,UPI,Paid,53584.76
+1526,1526,Credit Card,Paid,34806.61
+1527,1527,Debit Card,Paid,36224.11
+1528,1528,COD,Refunded,0.0
+1529,1529,Debit Card,Paid,57387.42
+1530,1530,Credit Card,Paid,55962.29
+1531,1531,Credit Card,Paid,11105.77
+1532,1532,UPI,Paid,10201.26
+1533,1533,Net Banking,Paid,1901.08
+1534,1534,COD,Paid,15128.15
+1535,1535,Debit Card,Paid,4915.26
+1536,1536,UPI,Paid,5435.43
+1537,1537,Credit Card,Paid,69047.31
+1538,1538,Credit Card,Paid,50459.75
+1539,1539,Debit Card,Refunded,0.0
+1540,1540,COD,Paid,12461.52
+1541,1541,COD,Paid,38115.74
+1542,1542,Credit Card,Paid,1541.83
+1543,1543,UPI,Paid,13297.12
+1544,1544,COD,Paid,7852.09
+1545,1545,Credit Card,Paid,35866.31
+1546,1546,Debit Card,Paid,50677.66
+1547,1547,Net Banking,Paid,32094.84
+1548,1548,Net Banking,Paid,57225.0
+1549,1549,Debit Card,Paid,39219.7
+1550,1550,UPI,Paid,21976.21
+1551,1551,Net Banking,Paid,37281.6
+1552,1552,Net Banking,Paid,55344.99
+1553,1553,Net Banking,Paid,41766.73
+1554,1554,Net Banking,Refunded,0.0
+1555,1555,Net Banking,Paid,27874.38
+1556,1556,UPI,Paid,8335.31
+1557,1557,COD,Paid,11180.88
+1558,1558,Credit Card,Refunded,0.0
+1559,1559,Credit Card,Paid,27596.39
+1560,1560,Credit Card,Paid,63380.2
+1561,1561,COD,Paid,54527.44
+1562,1562,Net Banking,Paid,20836.47
+1563,1563,Net Banking,Paid,35949.06
+1564,1564,Net Banking,Paid,38600.38
+1565,1565,Credit Card,Paid,9603.16
+1566,1566,UPI,Paid,70709.02
+1567,1567,Credit Card,Paid,37611.05
+1568,1568,Debit Card,Paid,45541.5
+1569,1569,COD,Paid,46930.83
+1570,1570,Debit Card,Paid,37167.97
+1571,1571,COD,Paid,37593.48
+1572,1572,UPI,Paid,60806.38
+1573,1573,UPI,Paid,2854.09
+1574,1574,Net Banking,Refunded,0.0
+1575,1575,Debit Card,Paid,3180.59
+1576,1576,Debit Card,Paid,12728.75
+1577,1577,COD,Paid,29486.5
+1578,1578,COD,Paid,37046.25
+1579,1579,Credit Card,Paid,35501.47
+1580,1580,COD,Paid,4652.42
+1581,1581,Debit Card,Paid,46462.01
+1582,1582,Credit Card,Paid,5076.09
+1583,1583,UPI,Paid,26491.32
+1584,1584,UPI,Paid,66905.05
+1585,1585,Debit Card,Paid,26213.16
+1586,1586,Debit Card,Paid,49762.38
+1587,1587,Debit Card,Paid,6828.16
+1588,1588,Debit Card,Paid,25650.77
+1589,1589,COD,Refunded,0.0
+1590,1590,Net Banking,Paid,67655.03
+1591,1591,COD,Paid,2156.62
+1592,1592,Net Banking,Paid,24520.39
+1593,1593,Net Banking,Paid,51969.37
+1594,1594,Credit Card,Paid,60953.56
+1595,1595,Credit Card,Refunded,0.0
+1596,1596,UPI,Refunded,0.0
+1597,1597,Debit Card,Paid,16448.97
+1598,1598,UPI,Paid,30451.04
+1599,1599,Debit Card,Paid,63391.92
+1600,1600,Net Banking,Paid,5511.6
+1601,1601,Debit Card,Paid,16125.57
+1602,1602,COD,Paid,60407.44
+1603,1603,COD,Paid,15405.74
+1604,1604,Credit Card,Paid,34265.53
+1605,1605,Credit Card,Paid,47274.37
+1606,1606,Net Banking,Paid,37690.67
+1607,1607,COD,Paid,70318.64
+1608,1608,UPI,Refunded,0.0
+1609,1609,Credit Card,Paid,15448.28
+1610,1610,Net Banking,Paid,56109.3
+1611,1611,UPI,Refunded,0.0
+1612,1612,Debit Card,Paid,15665.07
+1613,1613,Credit Card,Paid,12463.53
+1614,1614,UPI,Paid,18267.01
+1615,1615,Net Banking,Paid,59879.83
+1616,1616,UPI,Paid,74351.34
+1617,1617,Debit Card,Paid,12372.21
+1618,1618,UPI,Paid,49570.97
+1619,1619,UPI,Paid,36695.23
+1620,1620,Net Banking,Refunded,0.0
+1621,1621,Net Banking,Refunded,0.0
+1622,1622,COD,Paid,63284.89
+1623,1623,COD,Paid,37768.52
+1624,1624,UPI,Paid,69900.89
+1625,1625,Debit Card,Paid,45186.69
+1626,1626,Credit Card,Paid,62508.9
+1627,1627,Credit Card,Paid,16741.62
+1628,1628,COD,Paid,33240.92
+1629,1629,UPI,Paid,37031.71
+1630,1630,Credit Card,Paid,41158.0
+1631,1631,Debit Card,Refunded,0.0
+1632,1632,UPI,Refunded,0.0
+1633,1633,UPI,Paid,72526.98
+1634,1634,Debit Card,Paid,68850.57
+1635,1635,Debit Card,Paid,29159.42
+1636,1636,Net Banking,Refunded,0.0
+1637,1637,Debit Card,Refunded,0.0
+1638,1638,Credit Card,Refunded,0.0
+1639,1639,Net Banking,Refunded,0.0
+1640,1640,Net Banking,Paid,24130.23
+1641,1641,Net Banking,Paid,20915.72
+1642,1642,Debit Card,Refunded,0.0
+1643,1643,UPI,Refunded,0.0
+1644,1644,Debit Card,Paid,52536.92
+1645,1645,Debit Card,Paid,45357.64
+1646,1646,Credit Card,Paid,52293.15
+1647,1647,UPI,Paid,33533.67
+1648,1648,COD,Paid,15405.61
+1649,1649,Credit Card,Paid,8756.7
+1650,1650,Debit Card,Paid,51588.63
+1651,1651,Debit Card,Paid,36138.23
+1652,1652,Debit Card,Refunded,0.0
+1653,1653,Net Banking,Paid,6787.72
+1654,1654,Credit Card,Refunded,0.0
+1655,1655,COD,Refunded,0.0
+1656,1656,Net Banking,Paid,17538.69
+1657,1657,UPI,Refunded,0.0
+1658,1658,Credit Card,Paid,46541.3
+1659,1659,COD,Paid,71873.45
+1660,1660,Net Banking,Paid,1551.56
+1661,1661,Credit Card,Paid,37314.1
+1662,1662,Debit Card,Paid,70980.9
+1663,1663,Net Banking,Paid,56110.01
+1664,1664,Debit Card,Refunded,0.0
+1665,1665,Net Banking,Paid,50950.55
+1666,1666,Credit Card,Refunded,0.0
+1667,1667,COD,Paid,34097.76
+1668,1668,Net Banking,Paid,48719.05
+1669,1669,Net Banking,Refunded,0.0
+1670,1670,Net Banking,Paid,16310.22
+1671,1671,COD,Paid,44991.1
+1672,1672,Net Banking,Refunded,0.0
+1673,1673,COD,Refunded,0.0
+1674,1674,Debit Card,Paid,56244.02
+1675,1675,Net Banking,Paid,46664.51
+1676,1676,COD,Refunded,0.0
+1677,1677,COD,Paid,43746.27
+1678,1678,Credit Card,Refunded,0.0
+1679,1679,Credit Card,Paid,24140.15
+1680,1680,Credit Card,Paid,9204.73
+1681,1681,Debit Card,Refunded,0.0
+1682,1682,COD,Refunded,0.0
+1683,1683,Net Banking,Paid,69540.41
+1684,1684,Credit Card,Refunded,0.0
+1685,1685,Net Banking,Paid,64051.01
+1686,1686,Credit Card,Paid,14574.54
+1687,1687,Net Banking,Paid,35533.44
+1688,1688,Net Banking,Refunded,0.0
+1689,1689,COD,Refunded,0.0
+1690,1690,Credit Card,Paid,34603.1
+1691,1691,Debit Card,Paid,26545.52
+1692,1692,Debit Card,Paid,62704.05
+1693,1693,COD,Paid,66871.64
+1694,1694,Net Banking,Paid,39688.15
+1695,1695,UPI,Paid,18838.73
+1696,1696,UPI,Paid,2434.18
+1697,1697,UPI,Refunded,0.0
+1698,1698,Net Banking,Paid,11956.27
+1699,1699,UPI,Paid,47312.58
+1700,1700,Net Banking,Paid,72747.9
+1701,1701,COD,Refunded,0.0
+1702,1702,Debit Card,Paid,16246.83
+1703,1703,COD,Paid,59961.95
+1704,1704,Credit Card,Paid,28913.62
+1705,1705,UPI,Refunded,0.0
+1706,1706,Net Banking,Paid,63999.76
+1707,1707,Credit Card,Refunded,0.0
+1708,1708,Debit Card,Paid,22741.73
+1709,1709,UPI,Paid,45461.76
+1710,1710,Net Banking,Paid,38692.67
+1711,1711,UPI,Paid,20501.72
+1712,1712,Credit Card,Paid,31978.96
+1713,1713,COD,Paid,47486.13
+1714,1714,Credit Card,Paid,73008.75
+1715,1715,UPI,Paid,39782.26
+1716,1716,Net Banking,Paid,35382.33
+1717,1717,Debit Card,Paid,11571.19
+1718,1718,UPI,Paid,39470.36
+1719,1719,UPI,Paid,6201.67
+1720,1720,COD,Paid,32156.06
+1721,1721,COD,Paid,26981.59
+1722,1722,Credit Card,Paid,8988.19
+1723,1723,Net Banking,Paid,63296.78
+1724,1724,Net Banking,Paid,22674.74
+1725,1725,Debit Card,Paid,50434.36
+1726,1726,Credit Card,Refunded,0.0
+1727,1727,COD,Paid,14289.01
+1728,1728,COD,Paid,65435.38
+1729,1729,Credit Card,Paid,935.61
+1730,1730,COD,Paid,36045.43
+1731,1731,COD,Paid,36760.83
+1732,1732,Net Banking,Refunded,0.0
+1733,1733,Credit Card,Paid,7028.82
+1734,1734,Credit Card,Paid,61289.63
+1735,1735,Credit Card,Paid,16087.6
+1736,1736,COD,Refunded,0.0
+1737,1737,Credit Card,Paid,6913.97
+1738,1738,Credit Card,Paid,31930.0
+1739,1739,Net Banking,Refunded,0.0
+1740,1740,Credit Card,Paid,64554.84
+1741,1741,UPI,Refunded,0.0
+1742,1742,Net Banking,Paid,1086.63
+1743,1743,COD,Paid,63721.91
+1744,1744,Net Banking,Paid,41795.69
+1745,1745,COD,Paid,36714.52
+1746,1746,Credit Card,Refunded,0.0
+1747,1747,COD,Paid,5022.5
+1748,1748,Net Banking,Paid,41717.55
+1749,1749,Debit Card,Paid,9212.09
+1750,1750,Debit Card,Paid,52464.83
+1751,1751,Credit Card,Paid,14819.0
+1752,1752,Debit Card,Refunded,0.0
+1753,1753,Net Banking,Paid,64082.31
+1754,1754,Net Banking,Paid,66296.42
+1755,1755,Debit Card,Paid,62564.52
+1756,1756,COD,Refunded,0.0
+1757,1757,Net Banking,Paid,21543.06
+1758,1758,Net Banking,Paid,13410.19
+1759,1759,Net Banking,Refunded,0.0
+1760,1760,UPI,Paid,17986.56
+1761,1761,Credit Card,Paid,66127.5
+1762,1762,UPI,Refunded,0.0
+1763,1763,Credit Card,Paid,25661.24
+1764,1764,Debit Card,Paid,42367.62
+1765,1765,COD,Paid,57818.36
+1766,1766,COD,Refunded,0.0
+1767,1767,Net Banking,Paid,50376.7
+1768,1768,UPI,Paid,72217.21
+1769,1769,UPI,Refunded,0.0
+1770,1770,UPI,Paid,3626.72
+1771,1771,Debit Card,Paid,68368.44
+1772,1772,UPI,Paid,33393.08
+1773,1773,Credit Card,Paid,48708.43
+1774,1774,Net Banking,Paid,63720.33
+1775,1775,Net Banking,Paid,57792.97
+1776,1776,Debit Card,Paid,21863.49
+1777,1777,Credit Card,Paid,53782.38
+1778,1778,Credit Card,Paid,56613.87
+1779,1779,Net Banking,Paid,60231.77
+1780,1780,Debit Card,Paid,71412.12
+1781,1781,COD,Paid,33472.11
+1782,1782,Credit Card,Paid,6815.98
+1783,1783,Credit Card,Paid,5079.39
+1784,1784,COD,Paid,4806.83
+1785,1785,COD,Refunded,0.0
+1786,1786,Debit Card,Paid,54255.55
+1787,1787,COD,Refunded,0.0
+1788,1788,Credit Card,Paid,52671.98
+1789,1789,Net Banking,Paid,47014.8
+1790,1790,Net Banking,Paid,26221.17
+1791,1791,UPI,Paid,15198.53
+1792,1792,Credit Card,Paid,25419.72
+1793,1793,UPI,Paid,74398.34
+1794,1794,Credit Card,Paid,41608.05
+1795,1795,COD,Paid,2577.9
+1796,1796,Net Banking,Paid,18479.81
+1797,1797,Debit Card,Paid,8727.92
+1798,1798,UPI,Paid,47210.72
+1799,1799,Debit Card,Paid,48996.7
+1800,1800,Credit Card,Paid,55395.97
+1801,1801,COD,Paid,74180.51
+1802,1802,COD,Paid,17920.92
+1803,1803,Credit Card,Paid,10927.88
+1804,1804,Debit Card,Paid,24924.6
+1805,1805,Net Banking,Paid,7800.09
+1806,1806,Credit Card,Paid,7372.52
+1807,1807,COD,Paid,16501.44
+1808,1808,Net Banking,Paid,44323.84
+1809,1809,Net Banking,Paid,44030.63
+1810,1810,Net Banking,Paid,69862.15
+1811,1811,Net Banking,Paid,11253.79
+1812,1812,COD,Paid,72618.37
+1813,1813,UPI,Paid,52238.07
+1814,1814,UPI,Paid,12184.56
+1815,1815,Debit Card,Paid,63997.68
+1816,1816,UPI,Paid,22074.5
+1817,1817,Debit Card,Paid,23216.88
+1818,1818,COD,Paid,2584.35
+1819,1819,Debit Card,Refunded,0.0
+1820,1820,UPI,Paid,14139.25
+1821,1821,UPI,Paid,41291.53
+1822,1822,Net Banking,Paid,36347.64
+1823,1823,COD,Paid,58710.53
+1824,1824,Net Banking,Paid,57265.37
+1825,1825,Debit Card,Paid,34019.74
+1826,1826,Net Banking,Paid,60085.97
+1827,1827,COD,Paid,17845.26
+1828,1828,Debit Card,Refunded,0.0
+1829,1829,UPI,Paid,7095.48
+1830,1830,Debit Card,Paid,47443.14
+1831,1831,UPI,Paid,48564.4
+1832,1832,UPI,Paid,71660.04
+1833,1833,COD,Paid,39370.66
+1834,1834,Credit Card,Refunded,0.0
+1835,1835,COD,Paid,20984.71
+1836,1836,Debit Card,Paid,6806.27
+1837,1837,UPI,Paid,44372.53
+1838,1838,COD,Paid,33057.8
+1839,1839,UPI,Paid,28959.82
+1840,1840,Debit Card,Paid,13027.62
+1841,1841,Net Banking,Paid,7177.33
+1842,1842,Debit Card,Paid,13104.73
+1843,1843,Net Banking,Paid,2524.25
+1844,1844,Debit Card,Paid,24343.09
+1845,1845,UPI,Refunded,0.0
+1846,1846,COD,Paid,15590.68
+1847,1847,Net Banking,Paid,37226.97
+1848,1848,COD,Paid,20561.92
+1849,1849,Credit Card,Paid,5376.64
+1850,1850,UPI,Refunded,0.0
+1851,1851,Credit Card,Paid,57341.88
+1852,1852,COD,Paid,42834.3
+1853,1853,COD,Paid,58824.68
+1854,1854,Net Banking,Paid,58760.76
+1855,1855,Net Banking,Paid,34154.78
+1856,1856,UPI,Refunded,0.0
+1857,1857,COD,Paid,70046.26
+1858,1858,Debit Card,Paid,63041.84
+1859,1859,Debit Card,Refunded,0.0
+1860,1860,UPI,Paid,12525.51
+1861,1861,Credit Card,Paid,7183.78
+1862,1862,Net Banking,Paid,41957.69
+1863,1863,Debit Card,Refunded,0.0
+1864,1864,Net Banking,Paid,70932.93
+1865,1865,Debit Card,Refunded,0.0
+1866,1866,UPI,Paid,34755.05
+1867,1867,COD,Refunded,0.0
+1868,1868,Credit Card,Paid,818.8
+1869,1869,Net Banking,Paid,41906.4
+1870,1870,UPI,Paid,29762.94
+1871,1871,Net Banking,Refunded,0.0
+1872,1872,Net Banking,Refunded,0.0
+1873,1873,UPI,Paid,27168.45
+1874,1874,Net Banking,Refunded,0.0
+1875,1875,Debit Card,Paid,17003.3
+1876,1876,UPI,Paid,69144.2
+1877,1877,Credit Card,Paid,47080.12
+1878,1878,UPI,Refunded,0.0
+1879,1879,COD,Paid,37216.42
+1880,1880,Net Banking,Refunded,0.0
+1881,1881,Net Banking,Paid,65308.76
+1882,1882,COD,Paid,41608.0
+1883,1883,UPI,Paid,51337.58
+1884,1884,Debit Card,Paid,10054.36
+1885,1885,Debit Card,Refunded,0.0
+1886,1886,COD,Paid,63651.2
+1887,1887,Net Banking,Paid,19342.62
+1888,1888,UPI,Paid,70372.83
+1889,1889,Debit Card,Refunded,0.0
+1890,1890,Debit Card,Paid,51172.92
+1891,1891,Credit Card,Refunded,0.0
+1892,1892,Net Banking,Paid,21206.01
+1893,1893,UPI,Paid,884.37
+1894,1894,Credit Card,Refunded,0.0
+1895,1895,Credit Card,Paid,32074.61
+1896,1896,UPI,Paid,12753.88
+1897,1897,COD,Paid,36257.5
+1898,1898,Credit Card,Refunded,0.0
+1899,1899,UPI,Refunded,0.0
+1900,1900,UPI,Paid,39215.79
+1901,1901,UPI,Paid,45197.37
+1902,1902,UPI,Paid,33760.99
+1903,1903,UPI,Refunded,0.0
+1904,1904,UPI,Paid,5119.17
+1905,1905,UPI,Paid,46000.03
+1906,1906,Net Banking,Paid,4656.35
+1907,1907,Credit Card,Paid,7639.35
+1908,1908,Net Banking,Paid,59166.87
+1909,1909,COD,Paid,35083.58
+1910,1910,UPI,Paid,8045.21
+1911,1911,UPI,Paid,39032.36
+1912,1912,COD,Paid,1415.5
+1913,1913,COD,Paid,67875.56
+1914,1914,COD,Paid,26976.65
+1915,1915,UPI,Paid,14351.29
+1916,1916,COD,Paid,10012.22
+1917,1917,COD,Paid,56700.84
+1918,1918,COD,Paid,11349.04
+1919,1919,COD,Refunded,0.0
+1920,1920,Credit Card,Paid,49496.92
+1921,1921,UPI,Paid,61529.19
+1922,1922,Credit Card,Refunded,0.0
+1923,1923,Net Banking,Paid,25945.62
+1924,1924,COD,Refunded,0.0
+1925,1925,Credit Card,Paid,46399.68
+1926,1926,UPI,Paid,34345.51
+1927,1927,Credit Card,Paid,16845.74
+1928,1928,Credit Card,Paid,17655.41
+1929,1929,Debit Card,Refunded,0.0
+1930,1930,UPI,Paid,28505.43
+1931,1931,COD,Paid,1236.96
+1932,1932,COD,Paid,11108.95
+1933,1933,Credit Card,Refunded,0.0
+1934,1934,Debit Card,Paid,21665.52
+1935,1935,Credit Card,Refunded,0.0
+1936,1936,Debit Card,Paid,15101.07
+1937,1937,Net Banking,Paid,2064.04
+1938,1938,Credit Card,Paid,59162.35
+1939,1939,Debit Card,Paid,34487.17
+1940,1940,COD,Paid,13266.31
+1941,1941,Credit Card,Paid,65939.89
+1942,1942,Net Banking,Paid,59719.91
+1943,1943,Credit Card,Paid,28382.02
+1944,1944,COD,Paid,57349.64
+1945,1945,UPI,Paid,59324.29
+1946,1946,COD,Refunded,0.0
+1947,1947,UPI,Paid,66494.65
+1948,1948,Credit Card,Paid,59429.29
+1949,1949,COD,Refunded,0.0
+1950,1950,Debit Card,Paid,37644.79
+1951,1951,Net Banking,Paid,28353.96
+1952,1952,COD,Paid,20490.99
+1953,1953,Credit Card,Paid,3227.03
+1954,1954,Debit Card,Paid,64806.04
+1955,1955,Debit Card,Paid,66708.82
+1956,1956,UPI,Paid,41516.12
+1957,1957,COD,Paid,33615.65
+1958,1958,Net Banking,Paid,35161.36
+1959,1959,Net Banking,Paid,35332.55
+1960,1960,Net Banking,Paid,20839.95
+1961,1961,UPI,Paid,20289.05
+1962,1962,UPI,Paid,63273.95
+1963,1963,UPI,Paid,69532.14
+1964,1964,Credit Card,Paid,3351.96
+1965,1965,Debit Card,Paid,25028.48
+1966,1966,COD,Refunded,0.0
+1967,1967,Debit Card,Paid,1135.77
+1968,1968,UPI,Refunded,0.0
+1969,1969,Credit Card,Refunded,0.0
+1970,1970,Credit Card,Paid,17454.6
+1971,1971,COD,Paid,17912.38
+1972,1972,Debit Card,Paid,35421.01
+1973,1973,Net Banking,Paid,23824.08
+1974,1974,UPI,Refunded,0.0
+1975,1975,Debit Card,Refunded,0.0
+1976,1976,Debit Card,Paid,1221.25
+1977,1977,Net Banking,Paid,17299.05
+1978,1978,Debit Card,Paid,58508.93
+1979,1979,Credit Card,Paid,2231.37
+1980,1980,COD,Refunded,0.0
+1981,1981,COD,Refunded,0.0
+1982,1982,Net Banking,Paid,73522.82
+1983,1983,UPI,Paid,40319.55
+1984,1984,Debit Card,Paid,42928.87
+1985,1985,Credit Card,Paid,13271.06
+1986,1986,UPI,Paid,62072.37
+1987,1987,Net Banking,Refunded,0.0
+1988,1988,COD,Paid,15838.98
+1989,1989,UPI,Paid,34372.44
+1990,1990,Net Banking,Refunded,0.0
+1991,1991,Net Banking,Paid,74224.84
+1992,1992,Credit Card,Paid,55864.14
+1993,1993,Net Banking,Paid,65348.46
+1994,1994,COD,Refunded,0.0
+1995,1995,Debit Card,Paid,37934.39
+1996,1996,UPI,Paid,1054.53
+1997,1997,Debit Card,Paid,45561.22
+1998,1998,COD,Paid,66003.33
+1999,1999,Net Banking,Paid,55428.16
+2000,2000,Debit Card,Paid,52673.58
+2001,2001,Credit Card,Paid,46170.55
+2002,2002,Net Banking,Refunded,0.0
+2003,2003,COD,Paid,29157.54
+2004,2004,Credit Card,Refunded,0.0
+2005,2005,Debit Card,Paid,20896.33
+2006,2006,Credit Card,Paid,68764.08
+2007,2007,UPI,Paid,31140.22
+2008,2008,Debit Card,Paid,6201.76
+2009,2009,COD,Paid,34094.73
+2010,2010,Net Banking,Paid,34931.48
+2011,2011,Credit Card,Paid,26102.5
+2012,2012,Credit Card,Paid,3314.21
+2013,2013,Net Banking,Paid,50437.02
+2014,2014,Net Banking,Paid,6649.87
+2015,2015,Credit Card,Paid,35573.69
+2016,2016,Credit Card,Paid,62967.94
+2017,2017,Credit Card,Paid,9749.28
+2018,2018,Debit Card,Paid,50518.72
+2019,2019,UPI,Paid,33329.02
+2020,2020,UPI,Paid,40156.26
+2021,2021,UPI,Paid,60957.63
+2022,2022,COD,Paid,51930.83
+2023,2023,Credit Card,Paid,4125.52
+2024,2024,UPI,Paid,28411.03
+2025,2025,Debit Card,Refunded,0.0
+2026,2026,UPI,Paid,51156.98
+2027,2027,Net Banking,Paid,13007.28
+2028,2028,COD,Paid,8522.45
+2029,2029,COD,Paid,14621.29
+2030,2030,Credit Card,Paid,70449.78
+2031,2031,Net Banking,Paid,27064.94
+2032,2032,Net Banking,Paid,24059.9
+2033,2033,COD,Paid,5418.21
+2034,2034,Net Banking,Refunded,0.0
+2035,2035,UPI,Paid,57682.11
+2036,2036,COD,Refunded,0.0
+2037,2037,Debit Card,Paid,19269.54
+2038,2038,Credit Card,Paid,52375.49
+2039,2039,Debit Card,Paid,13562.16
+2040,2040,COD,Paid,36418.71
+2041,2041,Credit Card,Paid,33943.91
+2042,2042,Credit Card,Refunded,0.0
+2043,2043,Debit Card,Refunded,0.0
+2044,2044,COD,Paid,55474.54
+2045,2045,Debit Card,Paid,4964.26
+2046,2046,UPI,Paid,11799.46
+2047,2047,Net Banking,Paid,69293.98
+2048,2048,Debit Card,Paid,65861.23
+2049,2049,Net Banking,Paid,59129.33
+2050,2050,Credit Card,Paid,61046.94
+2051,2051,COD,Paid,25179.64
+2052,2052,Credit Card,Paid,68044.09
+2053,2053,Net Banking,Paid,52372.71
+2054,2054,UPI,Paid,24461.96
+2055,2055,Credit Card,Paid,65305.07
+2056,2056,Credit Card,Paid,47760.34
+2057,2057,Credit Card,Paid,7336.07
+2058,2058,Net Banking,Paid,38303.13
+2059,2059,Net Banking,Paid,12729.83
+2060,2060,COD,Paid,45635.92
+2061,2061,Net Banking,Paid,72595.57
+2062,2062,Net Banking,Paid,71350.48
+2063,2063,COD,Paid,35568.15
+2064,2064,Net Banking,Paid,32790.57
+2065,2065,UPI,Paid,57263.73
+2066,2066,COD,Paid,68031.05
+2067,2067,Net Banking,Paid,41687.48
+2068,2068,COD,Paid,23285.62
+2069,2069,Net Banking,Paid,36322.9
+2070,2070,UPI,Paid,12026.97
+2071,2071,Net Banking,Paid,54912.46
+2072,2072,Debit Card,Refunded,0.0
+2073,2073,COD,Paid,36971.56
+2074,2074,UPI,Paid,30954.68
+2075,2075,Net Banking,Paid,69943.65
+2076,2076,Debit Card,Paid,57959.64
+2077,2077,Debit Card,Paid,53330.07
+2078,2078,Net Banking,Paid,4798.99
+2079,2079,Debit Card,Paid,18885.99
+2080,2080,Credit Card,Paid,53138.64
+2081,2081,Credit Card,Refunded,0.0
+2082,2082,Credit Card,Paid,18932.4
+2083,2083,Net Banking,Paid,9196.43
+2084,2084,UPI,Refunded,0.0
+2085,2085,Credit Card,Refunded,0.0
+2086,2086,COD,Paid,19338.91
+2087,2087,Net Banking,Paid,66555.49
+2088,2088,UPI,Paid,65791.84
+2089,2089,Debit Card,Paid,47895.43
+2090,2090,Net Banking,Paid,20542.09
+2091,2091,Net Banking,Refunded,0.0
+2092,2092,Net Banking,Paid,7716.86
+2093,2093,Net Banking,Paid,31554.75
+2094,2094,Credit Card,Paid,13641.9
+2095,2095,UPI,Paid,36742.11
+2096,2096,Credit Card,Paid,42748.36
+2097,2097,Credit Card,Paid,56368.72
+2098,2098,Net Banking,Refunded,0.0
+2099,2099,Credit Card,Paid,68516.37
+2100,2100,Debit Card,Paid,22337.86
+2101,2101,Net Banking,Paid,25990.32
+2102,2102,UPI,Paid,50623.94
+2103,2103,COD,Paid,56509.0
+2104,2104,UPI,Paid,7714.72
+2105,2105,Debit Card,Refunded,0.0
+2106,2106,Net Banking,Paid,35755.77
+2107,2107,Debit Card,Refunded,0.0
+2108,2108,Net Banking,Paid,70603.83
+2109,2109,Debit Card,Paid,4764.5
+2110,2110,Net Banking,Refunded,0.0
+2111,2111,UPI,Refunded,0.0
+2112,2112,Credit Card,Paid,9655.64
+2113,2113,Net Banking,Paid,34167.9
+2114,2114,Debit Card,Paid,31277.93
+2115,2115,Debit Card,Refunded,0.0
+2116,2116,Net Banking,Paid,33600.81
+2117,2117,Net Banking,Paid,46138.13
+2118,2118,UPI,Refunded,0.0
+2119,2119,Credit Card,Paid,29171.96
+2120,2120,COD,Paid,65779.43
+2121,2121,Debit Card,Paid,10025.67
+2122,2122,Net Banking,Refunded,0.0
+2123,2123,Net Banking,Refunded,0.0
+2124,2124,Credit Card,Paid,40779.76
+2125,2125,UPI,Paid,70843.64
+2126,2126,Debit Card,Paid,74505.43
+2127,2127,Debit Card,Paid,57590.01
+2128,2128,UPI,Refunded,0.0
+2129,2129,Net Banking,Paid,10613.85
+2130,2130,Credit Card,Paid,59767.76
+2131,2131,Debit Card,Paid,57592.14
+2132,2132,Net Banking,Paid,68307.45
+2133,2133,Net Banking,Paid,48336.61
+2134,2134,UPI,Paid,17154.54
+2135,2135,Credit Card,Paid,7140.89
+2136,2136,Credit Card,Paid,70679.57
+2137,2137,UPI,Paid,71578.11
+2138,2138,Net Banking,Paid,5110.43
+2139,2139,Credit Card,Paid,24313.4
+2140,2140,UPI,Paid,49948.84
+2141,2141,Debit Card,Refunded,0.0
+2142,2142,Credit Card,Paid,61303.02
+2143,2143,Debit Card,Paid,51158.58
+2144,2144,UPI,Refunded,0.0
+2145,2145,UPI,Paid,24350.38
+2146,2146,Net Banking,Paid,74765.22
+2147,2147,Net Banking,Paid,62237.2
+2148,2148,Credit Card,Paid,73595.14
+2149,2149,UPI,Paid,70115.25
+2150,2150,Net Banking,Paid,13837.01
+2151,2151,Credit Card,Paid,73837.02
+2152,2152,Net Banking,Paid,41321.75
+2153,2153,COD,Paid,56949.71
+2154,2154,Credit Card,Paid,21586.47
+2155,2155,Credit Card,Paid,64290.79
+2156,2156,UPI,Paid,56543.85
+2157,2157,COD,Paid,23153.51
+2158,2158,Credit Card,Paid,33420.34
+2159,2159,UPI,Paid,16751.17
+2160,2160,Credit Card,Paid,54583.83
+2161,2161,Credit Card,Paid,71304.66
+2162,2162,Credit Card,Refunded,0.0
+2163,2163,Debit Card,Paid,9242.34
+2164,2164,Net Banking,Paid,32819.7
+2165,2165,Net Banking,Paid,3032.47
+2166,2166,Net Banking,Refunded,0.0
+2167,2167,UPI,Paid,52038.72
+2168,2168,Net Banking,Paid,35043.7
+2169,2169,UPI,Paid,47608.85
+2170,2170,COD,Paid,9188.76
+2171,2171,COD,Paid,2215.49
+2172,2172,COD,Paid,20892.5
+2173,2173,Net Banking,Refunded,0.0
+2174,2174,UPI,Paid,43071.02
+2175,2175,Credit Card,Paid,68211.6
+2176,2176,COD,Paid,61058.66
+2177,2177,UPI,Paid,58868.85
+2178,2178,UPI,Paid,62867.22
+2179,2179,UPI,Refunded,0.0
+2180,2180,UPI,Paid,64719.26
+2181,2181,UPI,Paid,33818.85
+2182,2182,UPI,Paid,43343.54
+2183,2183,UPI,Paid,19628.66
+2184,2184,COD,Paid,38208.05
+2185,2185,UPI,Refunded,0.0
+2186,2186,COD,Refunded,0.0
+2187,2187,COD,Paid,49607.24
+2188,2188,Debit Card,Paid,52285.06
+2189,2189,UPI,Paid,40596.61
+2190,2190,Credit Card,Paid,61572.37
+2191,2191,Credit Card,Refunded,0.0
+2192,2192,Debit Card,Paid,41629.26
+2193,2193,COD,Paid,54818.28
+2194,2194,Credit Card,Paid,19920.25
+2195,2195,Net Banking,Refunded,0.0
+2196,2196,Debit Card,Paid,11171.67
+2197,2197,Debit Card,Paid,52411.82
+2198,2198,COD,Refunded,0.0
+2199,2199,Net Banking,Paid,31766.64
+2200,2200,UPI,Paid,2430.28
+2201,2201,COD,Paid,9784.28
+2202,2202,Debit Card,Paid,5413.97
+2203,2203,Credit Card,Paid,58466.29
+2204,2204,Credit Card,Paid,1234.82
+2205,2205,UPI,Paid,71407.82
+2206,2206,COD,Refunded,0.0
+2207,2207,COD,Paid,7617.77
+2208,2208,UPI,Paid,41589.9
+2209,2209,Credit Card,Paid,24190.73
+2210,2210,COD,Paid,60553.33
+2211,2211,Net Banking,Refunded,0.0
+2212,2212,COD,Paid,10004.13
+2213,2213,Net Banking,Paid,12084.1
+2214,2214,Debit Card,Paid,55288.97
+2215,2215,Net Banking,Paid,58425.85
+2216,2216,Debit Card,Paid,34605.1
+2217,2217,Net Banking,Paid,37916.08
+2218,2218,Credit Card,Refunded,0.0
+2219,2219,Debit Card,Paid,47854.83
+2220,2220,UPI,Refunded,0.0
+2221,2221,Credit Card,Refunded,0.0
+2222,2222,COD,Paid,4777.16
+2223,2223,Net Banking,Paid,60721.85
+2224,2224,Net Banking,Paid,38396.84
+2225,2225,COD,Refunded,0.0
+2226,2226,Credit Card,Paid,9789.52
+2227,2227,COD,Paid,1043.12
+2228,2228,COD,Refunded,0.0
+2229,2229,Credit Card,Paid,45884.92
+2230,2230,Credit Card,Paid,69798.81
+2231,2231,COD,Refunded,0.0
+2232,2232,Net Banking,Paid,71460.03
+2233,2233,Credit Card,Paid,28309.64
+2234,2234,Debit Card,Refunded,0.0
+2235,2235,UPI,Paid,36492.79
+2236,2236,Debit Card,Paid,47522.65
+2237,2237,Net Banking,Refunded,0.0
+2238,2238,UPI,Paid,63702.21
+2239,2239,UPI,Paid,34796.36
+2240,2240,Net Banking,Paid,26554.27
+2241,2241,Credit Card,Paid,1160.35
+2242,2242,Net Banking,Refunded,0.0
+2243,2243,Debit Card,Paid,68526.63
+2244,2244,Debit Card,Paid,35567.05
+2245,2245,Debit Card,Paid,66968.41
+2246,2246,Net Banking,Paid,74208.01
+2247,2247,UPI,Paid,10920.64
+2248,2248,UPI,Paid,66326.43
+2249,2249,Net Banking,Paid,21725.03
+2250,2250,Credit Card,Paid,25175.41
+2251,2251,UPI,Refunded,0.0
+2252,2252,Credit Card,Paid,36935.55
+2253,2253,Net Banking,Paid,56456.2
+2254,2254,Net Banking,Paid,54586.59
+2255,2255,UPI,Paid,8675.09
+2256,2256,Credit Card,Paid,12087.88
+2257,2257,COD,Paid,51034.12
+2258,2258,Debit Card,Paid,1098.15
+2259,2259,COD,Paid,6654.81
+2260,2260,Debit Card,Paid,54829.02
+2261,2261,Credit Card,Paid,9068.99
+2262,2262,UPI,Paid,61635.4
+2263,2263,Credit Card,Paid,54919.03
+2264,2264,UPI,Paid,47353.64
+2265,2265,Credit Card,Paid,30395.6
+2266,2266,UPI,Paid,32259.57
+2267,2267,Credit Card,Paid,28836.27
+2268,2268,COD,Paid,25545.25
+2269,2269,Debit Card,Paid,48468.55
+2270,2270,Net Banking,Paid,21401.42
+2271,2271,UPI,Paid,24328.15
+2272,2272,Credit Card,Paid,4383.73
+2273,2273,UPI,Refunded,0.0
+2274,2274,Debit Card,Refunded,0.0
+2275,2275,UPI,Paid,23174.57
+2276,2276,Debit Card,Refunded,0.0
+2277,2277,COD,Paid,55726.26
+2278,2278,Debit Card,Paid,45551.18
+2279,2279,UPI,Paid,44032.38
+2280,2280,UPI,Paid,47402.12
+2281,2281,Credit Card,Refunded,0.0
+2282,2282,UPI,Refunded,0.0
+2283,2283,Net Banking,Paid,46616.27
+2284,2284,UPI,Paid,15548.93
+2285,2285,Debit Card,Paid,14782.15
+2286,2286,Debit Card,Refunded,0.0
+2287,2287,Net Banking,Paid,33911.93
+2288,2288,COD,Paid,36470.14
+2289,2289,Credit Card,Paid,12936.67
+2290,2290,Credit Card,Paid,3885.67
+2291,2291,COD,Paid,61182.75
+2292,2292,COD,Paid,72879.61
+2293,2293,COD,Paid,42406.14
+2294,2294,COD,Paid,15915.88
+2295,2295,COD,Paid,44612.4
+2296,2296,Debit Card,Paid,38034.42
+2297,2297,Debit Card,Paid,64009.39
+2298,2298,COD,Paid,9373.2
+2299,2299,Debit Card,Paid,22242.33
+2300,2300,Credit Card,Paid,20647.4
+2301,2301,Debit Card,Paid,40327.32
+2302,2302,UPI,Paid,45584.39
+2303,2303,Credit Card,Paid,66356.99
+2304,2304,UPI,Paid,67426.01
+2305,2305,Credit Card,Refunded,0.0
+2306,2306,UPI,Paid,72409.45
+2307,2307,COD,Refunded,0.0
+2308,2308,Debit Card,Paid,54333.86
+2309,2309,Net Banking,Paid,47755.76
+2310,2310,Net Banking,Paid,24657.6
+2311,2311,Net Banking,Paid,33731.16
+2312,2312,Net Banking,Paid,11550.9
+2313,2313,Credit Card,Paid,34724.56
+2314,2314,Credit Card,Refunded,0.0
+2315,2315,Credit Card,Paid,21512.3
+2316,2316,Credit Card,Paid,51708.83
+2317,2317,Net Banking,Paid,32266.43
+2318,2318,UPI,Paid,54460.87
+2319,2319,UPI,Paid,7929.88
+2320,2320,UPI,Paid,57376.71
+2321,2321,Credit Card,Paid,19001.55
+2322,2322,UPI,Paid,45172.97
+2323,2323,UPI,Paid,40906.58
+2324,2324,Net Banking,Paid,10872.64
+2325,2325,Credit Card,Paid,23400.18
+2326,2326,COD,Paid,40992.72
+2327,2327,COD,Paid,2079.99
+2328,2328,Net Banking,Refunded,0.0
+2329,2329,Credit Card,Paid,590.18
+2330,2330,Debit Card,Paid,29211.04
+2331,2331,UPI,Paid,69165.97
+2332,2332,UPI,Paid,13132.15
+2333,2333,UPI,Paid,27119.44
+2334,2334,UPI,Refunded,0.0
+2335,2335,Debit Card,Paid,11757.17
+2336,2336,Debit Card,Paid,14011.73
+2337,2337,UPI,Paid,61408.41
+2338,2338,Debit Card,Paid,68759.46
+2339,2339,Credit Card,Paid,60001.92
+2340,2340,Net Banking,Paid,49361.13
+2341,2341,Net Banking,Paid,54240.09
+2342,2342,Debit Card,Paid,8930.72
+2343,2343,Credit Card,Refunded,0.0
+2344,2344,Net Banking,Paid,29183.8
+2345,2345,Debit Card,Paid,52159.85
+2346,2346,Credit Card,Paid,60259.5
+2347,2347,COD,Paid,31690.14
+2348,2348,Net Banking,Refunded,0.0
+2349,2349,COD,Paid,43781.81
+2350,2350,UPI,Paid,52165.67
+2351,2351,UPI,Paid,27447.35
+2352,2352,UPI,Refunded,0.0
+2353,2353,Credit Card,Paid,68396.46
+2354,2354,COD,Refunded,0.0
+2355,2355,UPI,Refunded,0.0
+2356,2356,Credit Card,Refunded,0.0
+2357,2357,Net Banking,Paid,55114.57
+2358,2358,COD,Paid,4529.21
+2359,2359,Credit Card,Paid,36023.58
+2360,2360,Credit Card,Paid,11443.06
+2361,2361,Net Banking,Refunded,0.0
+2362,2362,Credit Card,Paid,57523.62
+2363,2363,Net Banking,Refunded,0.0
+2364,2364,UPI,Paid,54330.53
+2365,2365,UPI,Paid,8789.37
+2366,2366,UPI,Paid,56459.4
+2367,2367,Net Banking,Paid,62534.67
+2368,2368,COD,Paid,53499.8
+2369,2369,Credit Card,Paid,23299.53
+2370,2370,Credit Card,Paid,72997.61
+2371,2371,Credit Card,Paid,16283.89
+2372,2372,COD,Paid,14185.19
+2373,2373,Net Banking,Paid,63207.62
+2374,2374,Net Banking,Paid,23832.63
+2375,2375,Net Banking,Paid,4573.04
+2376,2376,Debit Card,Paid,20609.01
+2377,2377,Credit Card,Paid,58520.4
+2378,2378,Credit Card,Paid,12625.65
+2379,2379,Credit Card,Refunded,0.0
+2380,2380,Credit Card,Refunded,0.0
+2381,2381,UPI,Paid,6835.43
+2382,2382,UPI,Paid,73993.8
+2383,2383,Debit Card,Paid,7444.21
+2384,2384,Credit Card,Paid,21538.96
+2385,2385,Credit Card,Paid,56512.25
+2386,2386,COD,Paid,50764.14
+2387,2387,UPI,Paid,37912.2
+2388,2388,UPI,Paid,59807.16
+2389,2389,UPI,Paid,12511.11
+2390,2390,Credit Card,Paid,7450.17
+2391,2391,Credit Card,Paid,49239.4
+2392,2392,COD,Paid,38964.41
+2393,2393,Debit Card,Paid,25935.44
+2394,2394,Net Banking,Refunded,0.0
+2395,2395,Net Banking,Paid,66855.65
+2396,2396,UPI,Paid,16057.14
+2397,2397,UPI,Refunded,0.0
+2398,2398,COD,Refunded,0.0
+2399,2399,Credit Card,Paid,37668.96
+2400,2400,Debit Card,Paid,12529.7
+2401,2401,Net Banking,Paid,7147.58
+2402,2402,Net Banking,Refunded,0.0
+2403,2403,COD,Refunded,0.0
+2404,2404,Net Banking,Refunded,0.0
+2405,2405,Credit Card,Refunded,0.0
+2406,2406,Debit Card,Refunded,0.0
+2407,2407,Net Banking,Paid,6720.05
+2408,2408,UPI,Refunded,0.0
+2409,2409,Credit Card,Paid,73318.66
+2410,2410,UPI,Paid,61682.01
+2411,2411,UPI,Paid,28498.72
+2412,2412,UPI,Paid,29422.61
+2413,2413,Net Banking,Paid,35207.88
+2414,2414,Net Banking,Paid,6893.78
+2415,2415,UPI,Paid,32767.02
+2416,2416,Credit Card,Paid,26010.55
+2417,2417,Net Banking,Paid,55725.71
+2418,2418,Credit Card,Refunded,0.0
+2419,2419,COD,Paid,16403.53
+2420,2420,Debit Card,Refunded,0.0
+2421,2421,Credit Card,Paid,73402.78
+2422,2422,Debit Card,Paid,71472.05
+2423,2423,UPI,Paid,47858.7
+2424,2424,Net Banking,Paid,30677.6
+2425,2425,Debit Card,Paid,39595.96
+2426,2426,Net Banking,Paid,62375.91
+2427,2427,Credit Card,Paid,72270.75
+2428,2428,COD,Paid,70674.65
+2429,2429,Net Banking,Refunded,0.0
+2430,2430,UPI,Paid,68488.54
+2431,2431,UPI,Paid,58838.89
+2432,2432,Debit Card,Paid,50263.21
+2433,2433,Debit Card,Refunded,0.0
+2434,2434,Credit Card,Paid,11712.72
+2435,2435,Net Banking,Paid,64890.45
+2436,2436,Net Banking,Paid,39291.53
+2437,2437,COD,Paid,47754.83
+2438,2438,Credit Card,Paid,3218.2
+2439,2439,COD,Paid,52385.23
+2440,2440,Credit Card,Paid,16602.23
+2441,2441,Debit Card,Paid,43474.31
+2442,2442,UPI,Paid,22994.86
+2443,2443,Net Banking,Refunded,0.0
+2444,2444,Net Banking,Refunded,0.0
+2445,2445,Credit Card,Paid,73068.23
+2446,2446,COD,Paid,32414.58
+2447,2447,Net Banking,Paid,40935.83
+2448,2448,UPI,Paid,21602.0
+2449,2449,UPI,Paid,60542.51
+2450,2450,COD,Paid,69971.01
+2451,2451,COD,Paid,7927.8
+2452,2452,Credit Card,Refunded,0.0
+2453,2453,UPI,Paid,58377.58
+2454,2454,Debit Card,Refunded,0.0
+2455,2455,Net Banking,Refunded,0.0
+2456,2456,COD,Paid,70501.45
+2457,2457,Debit Card,Paid,20436.88
+2458,2458,Net Banking,Paid,50660.91
+2459,2459,Debit Card,Paid,1656.99
+2460,2460,Debit Card,Paid,61592.56
+2461,2461,Credit Card,Refunded,0.0
+2462,2462,Net Banking,Paid,73025.03
+2463,2463,Credit Card,Paid,60199.21
+2464,2464,Net Banking,Paid,29585.67
+2465,2465,UPI,Paid,39037.14
+2466,2466,COD,Paid,60187.31
+2467,2467,Debit Card,Paid,63305.79
+2468,2468,UPI,Paid,12349.46
+2469,2469,COD,Paid,2410.2
+2470,2470,UPI,Paid,2572.47
+2471,2471,Credit Card,Paid,28989.16
+2472,2472,Credit Card,Paid,47767.5
+2473,2473,Credit Card,Paid,49112.94
+2474,2474,Net Banking,Paid,63114.03
+2475,2475,UPI,Paid,19905.74
+2476,2476,COD,Paid,47244.13
+2477,2477,UPI,Refunded,0.0
+2478,2478,Credit Card,Paid,11066.74
+2479,2479,Credit Card,Refunded,0.0
+2480,2480,Net Banking,Paid,8000.04
+2481,2481,Credit Card,Paid,36745.54
+2482,2482,Net Banking,Refunded,0.0
+2483,2483,Credit Card,Paid,13895.58
+2484,2484,UPI,Paid,42763.39
+2485,2485,Net Banking,Refunded,0.0
+2486,2486,COD,Paid,45199.47
+2487,2487,COD,Paid,19460.33
+2488,2488,Credit Card,Paid,40428.59
+2489,2489,Credit Card,Paid,65082.13
+2490,2490,Credit Card,Paid,24901.71
+2491,2491,UPI,Paid,20888.15
+2492,2492,Net Banking,Paid,53252.23
+2493,2493,Net Banking,Paid,60771.37
+2494,2494,Debit Card,Paid,19131.94
+2495,2495,COD,Paid,8165.65
+2496,2496,Net Banking,Paid,12841.16
+2497,2497,Debit Card,Paid,66272.87
+2498,2498,Net Banking,Paid,46906.87
+2499,2499,UPI,Paid,42752.08
+2500,2500,COD,Paid,12960.05
+2501,2501,COD,Paid,44221.76
+2502,2502,Debit Card,Paid,30173.85
+2503,2503,UPI,Paid,59421.78
+2504,2504,Debit Card,Paid,49443.12
+2505,2505,Debit Card,Paid,1217.66
+2506,2506,Credit Card,Paid,35170.56
+2507,2507,Credit Card,Paid,5434.52
+2508,2508,COD,Paid,16701.02
+2509,2509,Net Banking,Refunded,0.0
+2510,2510,Debit Card,Paid,56836.99
+2511,2511,Net Banking,Paid,15185.68
+2512,2512,UPI,Paid,74274.35
+2513,2513,Net Banking,Paid,13249.91
+2514,2514,COD,Paid,43442.83
+2515,2515,Net Banking,Paid,68417.41
+2516,2516,UPI,Refunded,0.0
+2517,2517,UPI,Paid,48535.79
+2518,2518,Debit Card,Paid,54382.4
+2519,2519,Net Banking,Paid,6442.66
+2520,2520,Net Banking,Paid,4006.92
+2521,2521,UPI,Refunded,0.0
+2522,2522,Credit Card,Paid,70358.93
+2523,2523,Debit Card,Paid,61996.51
+2524,2524,UPI,Paid,54456.88
+2525,2525,COD,Paid,54446.04
+2526,2526,Debit Card,Refunded,0.0
+2527,2527,UPI,Refunded,0.0
+2528,2528,Net Banking,Paid,25035.01
+2529,2529,COD,Refunded,0.0
+2530,2530,Credit Card,Paid,9432.66
+2531,2531,Net Banking,Refunded,0.0
+2532,2532,COD,Paid,33785.09
+2533,2533,Debit Card,Paid,43552.41
+2534,2534,UPI,Paid,58061.98
+2535,2535,Debit Card,Paid,57582.05
+2536,2536,Credit Card,Paid,62747.89
+2537,2537,UPI,Refunded,0.0
+2538,2538,Net Banking,Paid,1478.04
+2539,2539,COD,Paid,36829.6
+2540,2540,Debit Card,Refunded,0.0
+2541,2541,COD,Paid,34324.64
+2542,2542,Debit Card,Paid,68602.33
+2543,2543,COD,Refunded,0.0
+2544,2544,Debit Card,Paid,58611.57
+2545,2545,COD,Paid,12732.63
+2546,2546,UPI,Paid,8103.79
+2547,2547,Net Banking,Paid,8709.84
+2548,2548,COD,Paid,20373.37
+2549,2549,COD,Paid,26720.78
+2550,2550,Net Banking,Paid,26904.8
+2551,2551,Net Banking,Paid,32598.21
+2552,2552,Net Banking,Paid,28048.66
+2553,2553,Credit Card,Paid,69637.49
+2554,2554,COD,Paid,13660.06
+2555,2555,UPI,Paid,39137.08
+2556,2556,UPI,Paid,19046.35
+2557,2557,Credit Card,Paid,67181.86
+2558,2558,COD,Paid,40143.81
+2559,2559,UPI,Paid,53828.84
+2560,2560,Debit Card,Refunded,0.0
+2561,2561,Debit Card,Paid,15825.05
+2562,2562,UPI,Paid,21955.44
+2563,2563,COD,Refunded,0.0
+2564,2564,Credit Card,Refunded,0.0
+2565,2565,Credit Card,Paid,23975.88
+2566,2566,UPI,Paid,67540.26
+2567,2567,Credit Card,Paid,35857.75
+2568,2568,UPI,Paid,66153.69
+2569,2569,UPI,Paid,26734.7
+2570,2570,UPI,Paid,65554.78
+2571,2571,Credit Card,Refunded,0.0
+2572,2572,UPI,Paid,37984.41
+2573,2573,Net Banking,Paid,23192.87
+2574,2574,Debit Card,Refunded,0.0
+2575,2575,UPI,Paid,36743.75
+2576,2576,COD,Paid,22934.49
+2577,2577,COD,Refunded,0.0
+2578,2578,UPI,Paid,8900.7
+2579,2579,Credit Card,Refunded,0.0
+2580,2580,Net Banking,Paid,37588.5
+2581,2581,Net Banking,Paid,15869.91
+2582,2582,COD,Paid,8540.91
+2583,2583,Credit Card,Refunded,0.0
+2584,2584,Debit Card,Paid,68319.39
+2585,2585,Debit Card,Refunded,0.0
+2586,2586,Debit Card,Paid,14697.66
+2587,2587,COD,Paid,9660.61
+2588,2588,Net Banking,Refunded,0.0
+2589,2589,COD,Paid,11461.27
+2590,2590,Debit Card,Paid,46972.74
+2591,2591,UPI,Paid,21975.37
+2592,2592,COD,Paid,3551.01
+2593,2593,Net Banking,Paid,4462.9
+2594,2594,Debit Card,Paid,49688.87
+2595,2595,COD,Paid,26591.26
+2596,2596,UPI,Paid,71910.06
+2597,2597,Credit Card,Refunded,0.0
+2598,2598,Credit Card,Paid,44099.25
+2599,2599,Net Banking,Paid,35751.74
+2600,2600,Debit Card,Refunded,0.0
+2601,2601,Net Banking,Paid,44979.39
+2602,2602,Credit Card,Paid,65756.96
+2603,2603,Net Banking,Paid,57690.7
+2604,2604,Debit Card,Paid,15364.48
+2605,2605,Credit Card,Paid,69570.34
+2606,2606,UPI,Refunded,0.0
+2607,2607,COD,Paid,39729.57
+2608,2608,Net Banking,Paid,53588.59
+2609,2609,UPI,Paid,31827.67
+2610,2610,UPI,Paid,2468.45
+2611,2611,Credit Card,Refunded,0.0
+2612,2612,COD,Paid,38659.41
+2613,2613,Net Banking,Paid,65896.49
+2614,2614,COD,Paid,30519.19
+2615,2615,Debit Card,Paid,63020.25
+2616,2616,Debit Card,Paid,8475.14
+2617,2617,UPI,Paid,36369.36
+2618,2618,UPI,Paid,55665.23
+2619,2619,Net Banking,Paid,15777.3
+2620,2620,Credit Card,Paid,17154.0
+2621,2621,UPI,Paid,47303.84
+2622,2622,UPI,Paid,46962.96
+2623,2623,COD,Refunded,0.0
+2624,2624,UPI,Paid,18916.85
+2625,2625,UPI,Paid,33564.28
+2626,2626,Credit Card,Refunded,0.0
+2627,2627,Net Banking,Paid,19890.23
+2628,2628,UPI,Paid,46478.31
+2629,2629,Credit Card,Paid,11055.62
+2630,2630,Credit Card,Paid,38607.87
+2631,2631,UPI,Paid,36294.75
+2632,2632,Net Banking,Paid,37225.83
+2633,2633,Net Banking,Paid,52475.13
+2634,2634,UPI,Paid,11538.41
+2635,2635,UPI,Paid,29512.49
+2636,2636,Net Banking,Paid,48956.46
+2637,2637,Credit Card,Paid,68154.07
+2638,2638,UPI,Paid,66240.6
+2639,2639,COD,Refunded,0.0
+2640,2640,Net Banking,Paid,26488.14
+2641,2641,Debit Card,Paid,5176.05
+2642,2642,Credit Card,Paid,54081.08
+2643,2643,Net Banking,Paid,58979.59
+2644,2644,Net Banking,Paid,68753.92
+2645,2645,COD,Paid,45635.21
+2646,2646,Debit Card,Paid,49588.43
+2647,2647,COD,Paid,71662.0
+2648,2648,Credit Card,Paid,5533.96
+2649,2649,Net Banking,Paid,7692.26
+2650,2650,Credit Card,Refunded,0.0
+2651,2651,Net Banking,Paid,67534.68
+2652,2652,UPI,Refunded,0.0
+2653,2653,UPI,Paid,19161.05
+2654,2654,UPI,Paid,57369.72
+2655,2655,Net Banking,Paid,24426.36
+2656,2656,Credit Card,Paid,74170.88
+2657,2657,Debit Card,Paid,19310.87
+2658,2658,COD,Paid,15488.86
+2659,2659,UPI,Paid,6908.36
+2660,2660,UPI,Paid,2976.32
+2661,2661,UPI,Paid,58191.73
+2662,2662,COD,Paid,14305.17
+2663,2663,Net Banking,Paid,14665.2
+2664,2664,COD,Paid,26731.9
+2665,2665,Net Banking,Paid,60218.89
+2666,2666,COD,Paid,42901.86
+2667,2667,UPI,Paid,8018.02
+2668,2668,Debit Card,Paid,40770.08
+2669,2669,Credit Card,Paid,29586.77
+2670,2670,COD,Paid,6070.9
+2671,2671,UPI,Paid,37753.5
+2672,2672,Net Banking,Paid,52465.08
+2673,2673,Net Banking,Paid,49165.78
+2674,2674,UPI,Refunded,0.0
+2675,2675,Debit Card,Paid,15715.38
+2676,2676,Credit Card,Refunded,0.0
+2677,2677,COD,Refunded,0.0
+2678,2678,Debit Card,Paid,62707.76
+2679,2679,COD,Paid,71268.13
+2680,2680,Credit Card,Paid,66620.14
+2681,2681,Net Banking,Paid,54388.07
+2682,2682,Net Banking,Paid,17280.76
+2683,2683,Credit Card,Refunded,0.0
+2684,2684,Credit Card,Paid,69877.87
+2685,2685,UPI,Paid,45806.35
+2686,2686,Net Banking,Paid,36421.91
+2687,2687,COD,Paid,9830.19
+2688,2688,COD,Paid,9110.95
+2689,2689,UPI,Paid,26708.29
+2690,2690,Credit Card,Paid,17786.49
+2691,2691,COD,Refunded,0.0
+2692,2692,Credit Card,Paid,3910.59
+2693,2693,Credit Card,Paid,6207.57
+2694,2694,Credit Card,Paid,3757.1
+2695,2695,UPI,Paid,10163.86
+2696,2696,COD,Paid,6221.89
+2697,2697,Debit Card,Paid,37372.23
+2698,2698,Debit Card,Paid,33543.87
+2699,2699,Credit Card,Refunded,0.0
+2700,2700,COD,Paid,67026.9
+2701,2701,Net Banking,Paid,8276.17
+2702,2702,UPI,Paid,71316.98
+2703,2703,COD,Refunded,0.0
+2704,2704,UPI,Paid,23217.97
+2705,2705,UPI,Paid,54505.85
+2706,2706,Net Banking,Paid,52526.47
+2707,2707,Debit Card,Refunded,0.0
+2708,2708,UPI,Paid,44323.89
+2709,2709,Net Banking,Paid,21292.39
+2710,2710,UPI,Paid,64776.57
+2711,2711,Net Banking,Paid,15826.89
+2712,2712,COD,Paid,4393.34
+2713,2713,COD,Paid,26411.44
+2714,2714,Debit Card,Refunded,0.0
+2715,2715,Debit Card,Paid,44526.42
+2716,2716,Net Banking,Paid,62278.34
+2717,2717,UPI,Paid,69678.2
+2718,2718,Debit Card,Paid,29414.24
+2719,2719,COD,Paid,35030.94
+2720,2720,Net Banking,Paid,39159.01
+2721,2721,Credit Card,Refunded,0.0
+2722,2722,Debit Card,Paid,21412.16
+2723,2723,Debit Card,Paid,74911.05
+2724,2724,Debit Card,Paid,43045.66
+2725,2725,COD,Paid,20521.68
+2726,2726,Debit Card,Paid,9760.83
+2727,2727,UPI,Paid,63645.65
+2728,2728,Debit Card,Paid,1160.87
+2729,2729,Net Banking,Paid,48011.86
+2730,2730,COD,Paid,43677.99
+2731,2731,Credit Card,Paid,23894.98
+2732,2732,Net Banking,Paid,57565.27
+2733,2733,COD,Paid,17442.71
+2734,2734,UPI,Paid,4193.69
+2735,2735,COD,Refunded,0.0
+2736,2736,UPI,Paid,3625.69
+2737,2737,UPI,Refunded,0.0
+2738,2738,COD,Refunded,0.0
+2739,2739,UPI,Paid,3832.61
+2740,2740,UPI,Paid,38266.88
+2741,2741,Net Banking,Paid,15701.12
+2742,2742,Credit Card,Refunded,0.0
+2743,2743,Debit Card,Paid,24827.27
+2744,2744,Debit Card,Paid,67355.72
+2745,2745,Debit Card,Paid,2821.23
+2746,2746,COD,Paid,68434.51
+2747,2747,COD,Paid,60698.55
+2748,2748,Net Banking,Refunded,0.0
+2749,2749,Net Banking,Paid,2928.66
+2750,2750,UPI,Paid,74837.65
+2751,2751,COD,Refunded,0.0
+2752,2752,COD,Paid,31646.97
+2753,2753,COD,Paid,45729.1
+2754,2754,COD,Paid,24111.98
+2755,2755,Debit Card,Paid,68374.68
+2756,2756,UPI,Paid,34458.68
+2757,2757,Net Banking,Paid,18457.96
+2758,2758,UPI,Paid,6436.91
+2759,2759,Net Banking,Paid,49173.08
+2760,2760,Credit Card,Refunded,0.0
+2761,2761,COD,Refunded,0.0
+2762,2762,Debit Card,Paid,10791.44
+2763,2763,Net Banking,Paid,23881.4
+2764,2764,Credit Card,Paid,73751.96
+2765,2765,UPI,Paid,65792.22
+2766,2766,Net Banking,Paid,20121.52
+2767,2767,Net Banking,Refunded,0.0
+2768,2768,Credit Card,Refunded,0.0
+2769,2769,Net Banking,Refunded,0.0
+2770,2770,Credit Card,Paid,9995.25
+2771,2771,Debit Card,Paid,22357.7
+2772,2772,UPI,Paid,45852.43
+2773,2773,Net Banking,Paid,55536.76
+2774,2774,Net Banking,Paid,47496.98
+2775,2775,Credit Card,Paid,56945.67
+2776,2776,COD,Refunded,0.0
+2777,2777,COD,Paid,11843.1
+2778,2778,Debit Card,Paid,50706.08
+2779,2779,Debit Card,Paid,13665.81
+2780,2780,Debit Card,Paid,7718.95
+2781,2781,COD,Refunded,0.0
+2782,2782,Debit Card,Paid,63382.87
+2783,2783,Credit Card,Paid,24234.08
+2784,2784,Credit Card,Paid,61142.04
+2785,2785,COD,Paid,39175.56
+2786,2786,UPI,Paid,7910.26
+2787,2787,Credit Card,Paid,20901.71
+2788,2788,COD,Paid,70470.76
+2789,2789,Debit Card,Paid,8405.9
+2790,2790,COD,Paid,7650.21
+2791,2791,UPI,Paid,13079.51
+2792,2792,Net Banking,Paid,40574.74
+2793,2793,COD,Paid,28030.77
+2794,2794,Net Banking,Paid,55040.66
+2795,2795,UPI,Paid,68890.64
+2796,2796,UPI,Paid,66721.54
+2797,2797,UPI,Paid,74484.26
+2798,2798,Credit Card,Paid,60371.26
+2799,2799,Debit Card,Paid,6039.1
+2800,2800,UPI,Paid,34283.07
+2801,2801,UPI,Refunded,0.0
+2802,2802,COD,Paid,7982.69
+2803,2803,UPI,Paid,14684.7
+2804,2804,COD,Paid,47232.74
+2805,2805,Credit Card,Paid,65472.55
+2806,2806,Credit Card,Paid,35523.6
+2807,2807,UPI,Paid,37506.12
+2808,2808,UPI,Paid,64358.18
+2809,2809,Credit Card,Paid,5510.96
+2810,2810,Debit Card,Paid,13769.57
+2811,2811,Debit Card,Paid,28831.62
+2812,2812,Debit Card,Refunded,0.0
+2813,2813,Net Banking,Paid,65690.41
+2814,2814,Net Banking,Paid,29719.65
+2815,2815,Debit Card,Paid,7691.73
+2816,2816,Net Banking,Paid,72717.48
+2817,2817,UPI,Refunded,0.0
+2818,2818,Net Banking,Paid,52424.16
+2819,2819,UPI,Paid,45278.88
+2820,2820,Net Banking,Paid,20460.33
+2821,2821,Debit Card,Paid,42388.17
+2822,2822,Net Banking,Paid,29657.69
+2823,2823,Credit Card,Paid,68471.47
+2824,2824,Net Banking,Paid,47901.83
+2825,2825,COD,Refunded,0.0
+2826,2826,COD,Paid,58576.62
+2827,2827,UPI,Paid,25061.47
+2828,2828,Debit Card,Paid,2073.27
+2829,2829,UPI,Paid,57629.73
+2830,2830,Credit Card,Paid,16179.52
+2831,2831,Debit Card,Paid,29966.71
+2832,2832,Credit Card,Paid,68343.71
+2833,2833,UPI,Refunded,0.0
+2834,2834,COD,Paid,56756.57
+2835,2835,Debit Card,Paid,59455.09
+2836,2836,Credit Card,Paid,2306.2
+2837,2837,Net Banking,Paid,20798.14
+2838,2838,Debit Card,Paid,30355.94
+2839,2839,Net Banking,Paid,6201.27
+2840,2840,COD,Refunded,0.0
+2841,2841,Net Banking,Paid,7618.97
+2842,2842,Debit Card,Refunded,0.0
+2843,2843,Debit Card,Paid,38670.49
+2844,2844,COD,Paid,15598.67
+2845,2845,Credit Card,Paid,28555.26
+2846,2846,COD,Paid,42294.22
+2847,2847,Net Banking,Paid,18723.75
+2848,2848,COD,Paid,29826.57
+2849,2849,UPI,Paid,8568.67
+2850,2850,Net Banking,Paid,57954.83
+2851,2851,Credit Card,Paid,8616.66
+2852,2852,Credit Card,Paid,73198.4
+2853,2853,Credit Card,Paid,64929.66
+2854,2854,Net Banking,Paid,11029.13
+2855,2855,Credit Card,Paid,54365.91
+2856,2856,Debit Card,Paid,57671.93
+2857,2857,Debit Card,Paid,25671.2
+2858,2858,UPI,Paid,42615.77
+2859,2859,Net Banking,Paid,51934.6
+2860,2860,Credit Card,Refunded,0.0
+2861,2861,COD,Paid,34872.22
+2862,2862,UPI,Paid,74460.27
+2863,2863,UPI,Paid,52594.54
+2864,2864,Credit Card,Paid,39235.46
+2865,2865,Net Banking,Paid,65296.31
+2866,2866,Net Banking,Paid,13218.8
+2867,2867,Net Banking,Paid,56300.01
+2868,2868,Debit Card,Paid,22607.95
+2869,2869,COD,Paid,69186.78
+2870,2870,Credit Card,Paid,46324.99
+2871,2871,COD,Paid,22119.66
+2872,2872,Net Banking,Paid,28158.37
+2873,2873,Credit Card,Paid,16190.98
+2874,2874,UPI,Refunded,0.0
+2875,2875,UPI,Paid,31514.57
+2876,2876,UPI,Paid,23732.12
+2877,2877,COD,Paid,34665.22
+2878,2878,COD,Paid,44786.86
+2879,2879,Credit Card,Paid,26199.33
+2880,2880,Net Banking,Refunded,0.0
+2881,2881,Net Banking,Paid,54834.57
+2882,2882,Credit Card,Paid,42302.87
+2883,2883,Credit Card,Paid,44651.61
+2884,2884,Credit Card,Paid,13785.23
+2885,2885,Debit Card,Paid,44255.12
+2886,2886,Debit Card,Paid,58012.41
+2887,2887,Net Banking,Paid,65414.58
+2888,2888,Credit Card,Paid,13023.4
+2889,2889,Credit Card,Paid,69751.26
+2890,2890,UPI,Paid,35922.07
+2891,2891,Net Banking,Paid,10704.63
+2892,2892,UPI,Paid,35640.84
+2893,2893,Net Banking,Paid,42230.81
+2894,2894,COD,Paid,35848.61
+2895,2895,Credit Card,Refunded,0.0
+2896,2896,Credit Card,Refunded,0.0
+2897,2897,Debit Card,Paid,42256.2
+2898,2898,Debit Card,Refunded,0.0
+2899,2899,Net Banking,Paid,2384.52
+2900,2900,Credit Card,Paid,50417.91
+2901,2901,Credit Card,Refunded,0.0
+2902,2902,UPI,Refunded,0.0
+2903,2903,UPI,Paid,33435.0
+2904,2904,Debit Card,Paid,23624.11
+2905,2905,Debit Card,Paid,37958.11
+2906,2906,Net Banking,Paid,48717.75
+2907,2907,Debit Card,Paid,74682.47
+2908,2908,UPI,Paid,4763.41
+2909,2909,Net Banking,Refunded,0.0
+2910,2910,COD,Paid,13445.94
+2911,2911,Credit Card,Paid,3345.42
+2912,2912,Credit Card,Refunded,0.0
+2913,2913,UPI,Refunded,0.0
+2914,2914,UPI,Paid,47992.12
+2915,2915,COD,Refunded,0.0
+2916,2916,Debit Card,Refunded,0.0
+2917,2917,Debit Card,Refunded,0.0
+2918,2918,Net Banking,Paid,1555.76
+2919,2919,COD,Paid,50388.27
+2920,2920,Net Banking,Paid,54807.3
+2921,2921,COD,Paid,21026.65
+2922,2922,UPI,Paid,13386.13
+2923,2923,Debit Card,Paid,20895.35
+2924,2924,COD,Paid,42828.91
+2925,2925,Credit Card,Refunded,0.0
+2926,2926,UPI,Paid,6938.12
+2927,2927,Debit Card,Paid,13115.52
+2928,2928,Credit Card,Paid,6554.98
+2929,2929,Credit Card,Paid,62879.47
+2930,2930,UPI,Paid,56809.52
+2931,2931,Credit Card,Paid,53090.59
+2932,2932,Credit Card,Paid,24007.8
+2933,2933,Debit Card,Paid,66325.86
+2934,2934,Net Banking,Paid,52468.08
+2935,2935,COD,Paid,43612.86
+2936,2936,Credit Card,Paid,62297.76
+2937,2937,Credit Card,Paid,71250.05
+2938,2938,Net Banking,Refunded,0.0
+2939,2939,Debit Card,Paid,48627.59
+2940,2940,COD,Refunded,0.0
+2941,2941,Credit Card,Paid,59674.98
+2942,2942,UPI,Paid,16759.99
+2943,2943,Credit Card,Paid,49545.75
+2944,2944,Net Banking,Paid,44218.15
+2945,2945,UPI,Paid,44335.11
+2946,2946,Credit Card,Refunded,0.0
+2947,2947,UPI,Paid,35924.45
+2948,2948,Net Banking,Paid,68529.59
+2949,2949,COD,Paid,14368.97
+2950,2950,Net Banking,Paid,44721.32
+2951,2951,Debit Card,Paid,62640.18
+2952,2952,Debit Card,Paid,25671.93
+2953,2953,COD,Refunded,0.0
+2954,2954,COD,Paid,31863.46
+2955,2955,Credit Card,Paid,44684.17
+2956,2956,COD,Refunded,0.0
+2957,2957,Credit Card,Paid,71386.29
+2958,2958,UPI,Paid,49923.78
+2959,2959,Debit Card,Paid,23540.88
+2960,2960,Credit Card,Paid,30001.54
+2961,2961,UPI,Paid,66280.13
+2962,2962,UPI,Paid,18095.68
+2963,2963,Debit Card,Paid,18732.57
+2964,2964,Net Banking,Paid,36062.13
+2965,2965,Net Banking,Paid,51665.59
+2966,2966,Credit Card,Paid,28533.72
+2967,2967,Debit Card,Paid,68812.76
+2968,2968,Debit Card,Paid,70177.05
+2969,2969,Net Banking,Paid,61574.44
+2970,2970,Net Banking,Paid,29841.85
+2971,2971,Credit Card,Paid,55661.97
+2972,2972,Debit Card,Paid,13772.92
+2973,2973,COD,Paid,37858.47
+2974,2974,Credit Card,Paid,30164.47
+2975,2975,Debit Card,Paid,37746.25
+2976,2976,Credit Card,Paid,7417.35
+2977,2977,Net Banking,Paid,11730.69
+2978,2978,Credit Card,Refunded,0.0
+2979,2979,UPI,Paid,30167.1
+2980,2980,UPI,Paid,60564.06
+2981,2981,UPI,Paid,64753.75
+2982,2982,Net Banking,Paid,24267.42
+2983,2983,Net Banking,Paid,34374.56
+2984,2984,Debit Card,Paid,57966.29
+2985,2985,Net Banking,Paid,47741.73
+2986,2986,Debit Card,Paid,28275.49
+2987,2987,Credit Card,Paid,72896.88
+2988,2988,UPI,Paid,40112.52
+2989,2989,COD,Refunded,0.0
+2990,2990,Net Banking,Paid,15222.17
+2991,2991,UPI,Paid,4116.5
+2992,2992,COD,Paid,34788.68
+2993,2993,Debit Card,Paid,28012.58
+2994,2994,Credit Card,Paid,61528.12
+2995,2995,Debit Card,Paid,27087.96
+2996,2996,Debit Card,Paid,47880.71
+2997,2997,Credit Card,Paid,3227.62
+2998,2998,Credit Card,Paid,6761.49
+2999,2999,Debit Card,Refunded,0.0
+3000,3000,COD,Paid,51829.9
+3001,3001,Debit Card,Paid,34652.26
+3002,3002,UPI,Refunded,0.0
+3003,3003,Debit Card,Paid,38691.1
+3004,3004,UPI,Paid,56320.39
+3005,3005,UPI,Paid,71301.74
+3006,3006,COD,Paid,72404.42
+3007,3007,COD,Paid,74621.42
+3008,3008,COD,Paid,52222.16
+3009,3009,Debit Card,Refunded,0.0
+3010,3010,COD,Paid,51820.31
+3011,3011,Credit Card,Paid,3907.79
+3012,3012,Credit Card,Paid,21725.98
+3013,3013,Debit Card,Paid,58762.77
+3014,3014,Debit Card,Paid,34951.87
+3015,3015,Debit Card,Paid,16988.61
+3016,3016,COD,Paid,5247.32
+3017,3017,Debit Card,Paid,44299.61
+3018,3018,UPI,Refunded,0.0
+3019,3019,Net Banking,Paid,25874.4
+3020,3020,Credit Card,Paid,34915.09
+3021,3021,Debit Card,Paid,52480.54
+3022,3022,UPI,Refunded,0.0
+3023,3023,UPI,Refunded,0.0
+3024,3024,Debit Card,Paid,56226.81
+3025,3025,Net Banking,Paid,56438.89
+3026,3026,COD,Paid,12114.59
+3027,3027,UPI,Paid,42584.49
+3028,3028,Net Banking,Paid,73015.1
+3029,3029,Net Banking,Paid,28458.68
+3030,3030,Net Banking,Paid,71187.02
+3031,3031,Debit Card,Paid,16242.24
+3032,3032,Net Banking,Paid,64934.55
+3033,3033,Net Banking,Paid,30934.46
+3034,3034,UPI,Paid,21276.54
+3035,3035,Debit Card,Refunded,0.0
+3036,3036,Net Banking,Paid,40404.22
+3037,3037,Net Banking,Paid,56883.7
+3038,3038,Debit Card,Paid,69331.34
+3039,3039,Net Banking,Paid,40183.6
+3040,3040,Net Banking,Refunded,0.0
+3041,3041,Net Banking,Refunded,0.0
+3042,3042,Credit Card,Paid,47913.06
+3043,3043,COD,Refunded,0.0
+3044,3044,Debit Card,Refunded,0.0
+3045,3045,Net Banking,Paid,19120.59
+3046,3046,COD,Paid,7277.0
+3047,3047,Credit Card,Paid,29505.78
+3048,3048,Credit Card,Paid,34603.78
+3049,3049,Credit Card,Paid,35676.58
+3050,3050,UPI,Paid,10382.43
+3051,3051,COD,Paid,43531.37
+3052,3052,Net Banking,Paid,74233.64
+3053,3053,Debit Card,Paid,48282.75
+3054,3054,UPI,Paid,18742.33
+3055,3055,Net Banking,Paid,56271.34
+3056,3056,UPI,Refunded,0.0
+3057,3057,COD,Refunded,0.0
+3058,3058,COD,Paid,53826.72
+3059,3059,UPI,Paid,2267.15
+3060,3060,UPI,Refunded,0.0
+3061,3061,Net Banking,Refunded,0.0
+3062,3062,Debit Card,Paid,59163.05
+3063,3063,UPI,Paid,61979.53
+3064,3064,Debit Card,Paid,13087.03
+3065,3065,Credit Card,Paid,68516.61
+3066,3066,UPI,Paid,7735.86
+3067,3067,Credit Card,Paid,67490.05
+3068,3068,Net Banking,Paid,19869.97
+3069,3069,COD,Paid,59159.36
+3070,3070,Credit Card,Paid,44784.9
+3071,3071,Debit Card,Paid,21988.07
+3072,3072,Credit Card,Paid,27522.96
+3073,3073,Net Banking,Paid,47725.15
+3074,3074,Credit Card,Paid,22468.53
+3075,3075,Debit Card,Refunded,0.0
+3076,3076,COD,Refunded,0.0
+3077,3077,Debit Card,Paid,11553.07
+3078,3078,COD,Refunded,0.0
+3079,3079,Debit Card,Refunded,0.0
+3080,3080,Debit Card,Refunded,0.0
+3081,3081,Net Banking,Refunded,0.0
+3082,3082,Credit Card,Paid,13099.51
+3083,3083,UPI,Paid,67336.45
+3084,3084,Credit Card,Paid,17249.48
+3085,3085,UPI,Paid,45843.77
+3086,3086,COD,Paid,15172.19
+3087,3087,COD,Refunded,0.0
+3088,3088,UPI,Paid,55732.65
+3089,3089,COD,Refunded,0.0
+3090,3090,COD,Refunded,0.0
+3091,3091,COD,Paid,72797.57
+3092,3092,Credit Card,Paid,18973.91
+3093,3093,Credit Card,Refunded,0.0
+3094,3094,COD,Paid,53944.83
+3095,3095,Credit Card,Paid,41622.19
+3096,3096,Credit Card,Paid,62386.58
+3097,3097,Credit Card,Paid,23055.68
+3098,3098,UPI,Paid,57245.2
+3099,3099,UPI,Paid,66182.23
+3100,3100,Net Banking,Paid,36133.28
+3101,3101,COD,Paid,7940.76
+3102,3102,Net Banking,Paid,22847.09
+3103,3103,Credit Card,Paid,54138.62
+3104,3104,Net Banking,Paid,60529.56
+3105,3105,Debit Card,Paid,19255.21
+3106,3106,Net Banking,Paid,47519.05
+3107,3107,Debit Card,Paid,21639.8
+3108,3108,COD,Paid,19052.14
+3109,3109,Credit Card,Paid,23505.9
+3110,3110,COD,Refunded,0.0
+3111,3111,Net Banking,Paid,37436.2
+3112,3112,Net Banking,Refunded,0.0
+3113,3113,Credit Card,Paid,48022.28
+3114,3114,Credit Card,Paid,58519.99
+3115,3115,COD,Paid,37882.59
+3116,3116,COD,Paid,8167.33
+3117,3117,Credit Card,Paid,43040.13
+3118,3118,Credit Card,Paid,57596.6
+3119,3119,COD,Paid,49863.01
+3120,3120,Debit Card,Paid,49185.05
+3121,3121,Debit Card,Paid,69996.84
+3122,3122,Debit Card,Paid,11301.5
+3123,3123,COD,Paid,23993.33
+3124,3124,Net Banking,Paid,57320.8
+3125,3125,Credit Card,Paid,72666.66
+3126,3126,Credit Card,Paid,57645.12
+3127,3127,Debit Card,Paid,49823.07
+3128,3128,Debit Card,Paid,24477.51
+3129,3129,Credit Card,Paid,42217.93
+3130,3130,UPI,Refunded,0.0
+3131,3131,Net Banking,Paid,18613.77
+3132,3132,UPI,Refunded,0.0
+3133,3133,Net Banking,Paid,49626.66
+3134,3134,Net Banking,Paid,21370.62
+3135,3135,Debit Card,Paid,8057.27
+3136,3136,UPI,Refunded,0.0
+3137,3137,Debit Card,Paid,10504.21
+3138,3138,Credit Card,Refunded,0.0
+3139,3139,UPI,Paid,22764.74
+3140,3140,Debit Card,Paid,18769.39
+3141,3141,UPI,Paid,40061.55
+3142,3142,Debit Card,Paid,58021.5
+3143,3143,Credit Card,Paid,67930.21
+3144,3144,Debit Card,Paid,24434.4
+3145,3145,Debit Card,Refunded,0.0
+3146,3146,Credit Card,Refunded,0.0
+3147,3147,Net Banking,Paid,48346.9
+3148,3148,COD,Paid,62459.75
+3149,3149,UPI,Paid,1706.99
+3150,3150,COD,Paid,65544.53
+3151,3151,UPI,Paid,21557.16
+3152,3152,COD,Paid,6128.67
+3153,3153,COD,Paid,8868.95
+3154,3154,Credit Card,Paid,43257.43
+3155,3155,Debit Card,Paid,5944.73
+3156,3156,Credit Card,Refunded,0.0
+3157,3157,COD,Paid,25116.99
+3158,3158,Net Banking,Paid,34326.51
+3159,3159,COD,Paid,30409.22
+3160,3160,Net Banking,Paid,1905.94
+3161,3161,Debit Card,Paid,19784.54
+3162,3162,COD,Paid,34602.62
+3163,3163,COD,Paid,67046.64
+3164,3164,Debit Card,Paid,14569.13
+3165,3165,UPI,Paid,8016.79
+3166,3166,UPI,Paid,9985.6
+3167,3167,Credit Card,Refunded,0.0
+3168,3168,Debit Card,Paid,23068.25
+3169,3169,Debit Card,Paid,70254.52
+3170,3170,Net Banking,Refunded,0.0
+3171,3171,Net Banking,Paid,62644.71
+3172,3172,UPI,Paid,64137.01
+3173,3173,Net Banking,Paid,33171.74
+3174,3174,Credit Card,Paid,61180.21
+3175,3175,UPI,Paid,68539.6
+3176,3176,Net Banking,Paid,56867.17
+3177,3177,Debit Card,Paid,45561.21
+3178,3178,COD,Refunded,0.0
+3179,3179,Net Banking,Paid,36109.43
+3180,3180,Net Banking,Paid,1040.54
+3181,3181,UPI,Refunded,0.0
+3182,3182,Credit Card,Paid,70972.57
+3183,3183,Net Banking,Paid,6791.63
+3184,3184,Debit Card,Refunded,0.0
+3185,3185,COD,Paid,10984.82
+3186,3186,Net Banking,Paid,10032.15
+3187,3187,Credit Card,Paid,3404.82
+3188,3188,Net Banking,Paid,49740.94
+3189,3189,COD,Paid,31733.32
+3190,3190,Credit Card,Paid,55776.52
+3191,3191,Credit Card,Paid,65991.27
+3192,3192,Debit Card,Paid,37567.88
+3193,3193,UPI,Paid,46832.56
+3194,3194,Credit Card,Paid,2623.02
+3195,3195,COD,Paid,3964.21
+3196,3196,UPI,Paid,39627.74
+3197,3197,UPI,Paid,67340.56
+3198,3198,Net Banking,Paid,72670.41
+3199,3199,UPI,Refunded,0.0
+3200,3200,Debit Card,Refunded,0.0
+3201,3201,COD,Paid,24554.3
+3202,3202,COD,Paid,53865.49
+3203,3203,Credit Card,Paid,9874.56
+3204,3204,Net Banking,Paid,49611.14
+3205,3205,Credit Card,Paid,66575.39
+3206,3206,Debit Card,Paid,14254.69
+3207,3207,COD,Paid,73059.78
+3208,3208,Credit Card,Refunded,0.0
+3209,3209,COD,Paid,31940.56
+3210,3210,Net Banking,Paid,70129.52
+3211,3211,Credit Card,Paid,4077.37
+3212,3212,Credit Card,Paid,11150.11
+3213,3213,Net Banking,Paid,30058.89
+3214,3214,COD,Paid,64397.19
+3215,3215,COD,Paid,34181.76
+3216,3216,Debit Card,Paid,41168.02
+3217,3217,Debit Card,Refunded,0.0
+3218,3218,Net Banking,Paid,19518.69
+3219,3219,Debit Card,Paid,41393.11
+3220,3220,Debit Card,Paid,39170.93
+3221,3221,Credit Card,Refunded,0.0
+3222,3222,UPI,Paid,17420.82
+3223,3223,Debit Card,Paid,41509.63
+3224,3224,UPI,Paid,34216.08
+3225,3225,COD,Refunded,0.0
+3226,3226,UPI,Paid,11057.28
+3227,3227,COD,Paid,55139.22
+3228,3228,COD,Refunded,0.0
+3229,3229,Credit Card,Paid,60119.37
+3230,3230,Debit Card,Paid,71063.68
+3231,3231,COD,Paid,7960.29
+3232,3232,Credit Card,Paid,63321.29
+3233,3233,Credit Card,Paid,70693.3
+3234,3234,Net Banking,Refunded,0.0
+3235,3235,Net Banking,Paid,29538.04
+3236,3236,Debit Card,Paid,35366.31
+3237,3237,Debit Card,Paid,6077.85
+3238,3238,UPI,Paid,69267.39
+3239,3239,Net Banking,Paid,56760.13
+3240,3240,Credit Card,Paid,57462.17
+3241,3241,Net Banking,Paid,59080.31
+3242,3242,UPI,Refunded,0.0
+3243,3243,Net Banking,Paid,72270.12
+3244,3244,Credit Card,Paid,54585.43
+3245,3245,Debit Card,Paid,33531.91
+3246,3246,COD,Paid,47938.37
+3247,3247,Credit Card,Paid,57988.52
+3248,3248,COD,Refunded,0.0
+3249,3249,Debit Card,Paid,45947.66
+3250,3250,Debit Card,Paid,71236.85
+3251,3251,Credit Card,Paid,47203.93
+3252,3252,Debit Card,Paid,52012.05
+3253,3253,COD,Paid,39451.53
+3254,3254,Net Banking,Paid,64948.84
+3255,3255,UPI,Paid,72261.71
+3256,3256,Debit Card,Paid,21375.17
+3257,3257,Debit Card,Paid,48199.77
+3258,3258,Net Banking,Paid,6690.46
+3259,3259,Net Banking,Paid,44140.92
+3260,3260,Net Banking,Refunded,0.0
+3261,3261,COD,Paid,45694.73
+3262,3262,UPI,Paid,65344.31
+3263,3263,UPI,Refunded,0.0
+3264,3264,Credit Card,Refunded,0.0
+3265,3265,COD,Paid,43719.09
+3266,3266,UPI,Paid,61238.62
+3267,3267,Net Banking,Paid,48708.09
+3268,3268,Net Banking,Paid,64824.14
+3269,3269,UPI,Paid,55956.78
+3270,3270,Debit Card,Paid,42736.28
+3271,3271,UPI,Paid,22274.62
+3272,3272,Debit Card,Refunded,0.0
+3273,3273,Credit Card,Refunded,0.0
+3274,3274,Net Banking,Paid,33727.52
+3275,3275,Credit Card,Paid,74327.69
+3276,3276,Debit Card,Refunded,0.0
+3277,3277,Credit Card,Paid,30398.41
+3278,3278,COD,Paid,64320.15
+3279,3279,Credit Card,Refunded,0.0
+3280,3280,UPI,Paid,62236.89
+3281,3281,Credit Card,Paid,30751.86
+3282,3282,Net Banking,Paid,29010.88
+3283,3283,Debit Card,Paid,25606.59
+3284,3284,UPI,Paid,12361.69
+3285,3285,COD,Paid,14639.34
+3286,3286,COD,Paid,48351.93
+3287,3287,UPI,Paid,13754.15
+3288,3288,Net Banking,Paid,7455.59
+3289,3289,Debit Card,Paid,11359.53
+3290,3290,Debit Card,Paid,10410.91
+3291,3291,Credit Card,Paid,42972.96
+3292,3292,Credit Card,Paid,62046.99
+3293,3293,Credit Card,Paid,74454.46
+3294,3294,Credit Card,Paid,73753.04
+3295,3295,UPI,Paid,48768.18
+3296,3296,COD,Paid,18654.17
+3297,3297,COD,Paid,62925.84
+3298,3298,COD,Paid,14821.81
+3299,3299,Net Banking,Paid,30271.45
+3300,3300,Debit Card,Paid,19981.17
+3301,3301,Credit Card,Paid,32632.95
+3302,3302,Credit Card,Paid,40757.5
+3303,3303,Credit Card,Refunded,0.0
+3304,3304,COD,Paid,43632.41
+3305,3305,COD,Paid,35942.46
+3306,3306,COD,Paid,54147.92
+3307,3307,UPI,Paid,35163.84
+3308,3308,Net Banking,Paid,46601.04
+3309,3309,COD,Paid,71510.72
+3310,3310,Debit Card,Paid,42145.21
+3311,3311,Debit Card,Paid,65134.5
+3312,3312,Debit Card,Paid,71627.7
+3313,3313,Net Banking,Paid,2554.48
+3314,3314,Net Banking,Paid,57445.21
+3315,3315,Debit Card,Paid,49804.16
+3316,3316,COD,Paid,17826.04
+3317,3317,COD,Paid,11245.36
+3318,3318,UPI,Refunded,0.0
+3319,3319,UPI,Paid,56707.74
+3320,3320,Credit Card,Paid,5240.34
+3321,3321,Credit Card,Refunded,0.0
+3322,3322,UPI,Refunded,0.0
+3323,3323,COD,Refunded,0.0
+3324,3324,Net Banking,Paid,71202.73
+3325,3325,Debit Card,Paid,52382.92
+3326,3326,Net Banking,Paid,7641.82
+3327,3327,Net Banking,Paid,37726.3
+3328,3328,UPI,Refunded,0.0
+3329,3329,Debit Card,Paid,34153.7
+3330,3330,COD,Paid,66007.94
+3331,3331,UPI,Paid,51361.9
+3332,3332,Debit Card,Paid,1437.1
+3333,3333,Debit Card,Paid,60102.84
+3334,3334,COD,Paid,71700.52
+3335,3335,Debit Card,Paid,14043.11
+3336,3336,COD,Refunded,0.0
+3337,3337,Credit Card,Refunded,0.0
+3338,3338,UPI,Paid,11589.31
+3339,3339,UPI,Paid,3388.68
+3340,3340,Credit Card,Paid,70159.92
+3341,3341,Net Banking,Refunded,0.0
+3342,3342,Debit Card,Refunded,0.0
+3343,3343,Net Banking,Paid,69681.18
+3344,3344,UPI,Paid,70828.83
+3345,3345,Net Banking,Paid,18843.55
+3346,3346,UPI,Paid,59657.02
+3347,3347,COD,Refunded,0.0
+3348,3348,Debit Card,Paid,63659.17
+3349,3349,COD,Paid,42443.25
+3350,3350,Debit Card,Paid,56890.8
+3351,3351,Debit Card,Paid,10592.94
+3352,3352,UPI,Paid,32260.78
+3353,3353,COD,Paid,2275.64
+3354,3354,Debit Card,Paid,45919.91
+3355,3355,UPI,Paid,51461.9
+3356,3356,COD,Paid,71035.1
+3357,3357,Debit Card,Paid,67570.59
+3358,3358,Debit Card,Paid,4072.72
+3359,3359,UPI,Refunded,0.0
+3360,3360,COD,Paid,65591.04
+3361,3361,UPI,Paid,38401.55
+3362,3362,Credit Card,Refunded,0.0
+3363,3363,Net Banking,Paid,24363.13
+3364,3364,UPI,Paid,43050.33
+3365,3365,Debit Card,Paid,15849.22
+3366,3366,Debit Card,Paid,67877.49
+3367,3367,Debit Card,Refunded,0.0
+3368,3368,Credit Card,Paid,3834.38
+3369,3369,Net Banking,Refunded,0.0
+3370,3370,Debit Card,Refunded,0.0
+3371,3371,Debit Card,Paid,70550.32
+3372,3372,Net Banking,Paid,51925.95
+3373,3373,Net Banking,Refunded,0.0
+3374,3374,Net Banking,Paid,45209.66
+3375,3375,Credit Card,Paid,52352.13
+3376,3376,Net Banking,Paid,48000.98
+3377,3377,Debit Card,Paid,14160.21
+3378,3378,Debit Card,Paid,53769.24
+3379,3379,Debit Card,Refunded,0.0
+3380,3380,Credit Card,Paid,57193.7
+3381,3381,Credit Card,Paid,41828.87
+3382,3382,UPI,Paid,74669.11
+3383,3383,Credit Card,Refunded,0.0
+3384,3384,Credit Card,Paid,57309.34
+3385,3385,Credit Card,Paid,46341.4
+3386,3386,COD,Paid,44976.61
+3387,3387,Debit Card,Paid,73100.82
+3388,3388,Debit Card,Refunded,0.0
+3389,3389,Credit Card,Paid,69177.06
+3390,3390,Debit Card,Paid,4703.9
+3391,3391,Credit Card,Paid,5241.88
+3392,3392,Net Banking,Paid,49521.91
+3393,3393,Debit Card,Paid,63334.96
+3394,3394,Debit Card,Paid,12501.8
+3395,3395,COD,Paid,8796.75
+3396,3396,Debit Card,Paid,1800.9
+3397,3397,Credit Card,Refunded,0.0
+3398,3398,Net Banking,Paid,28900.4
+3399,3399,UPI,Refunded,0.0
+3400,3400,Net Banking,Paid,41145.9
+3401,3401,COD,Paid,48536.87
+3402,3402,Net Banking,Paid,34000.51
+3403,3403,Net Banking,Refunded,0.0
+3404,3404,COD,Paid,68997.28
+3405,3405,Credit Card,Paid,17176.07
+3406,3406,Debit Card,Refunded,0.0
+3407,3407,Credit Card,Paid,2059.82
+3408,3408,COD,Paid,34764.94
+3409,3409,Debit Card,Paid,74067.96
+3410,3410,Net Banking,Paid,70670.14
+3411,3411,Net Banking,Paid,55141.97
+3412,3412,Net Banking,Paid,27585.24
+3413,3413,Credit Card,Paid,54386.42
+3414,3414,COD,Paid,14726.9
+3415,3415,Net Banking,Paid,67576.4
+3416,3416,Credit Card,Paid,48478.0
+3417,3417,Debit Card,Paid,8594.44
+3418,3418,Credit Card,Paid,65323.26
+3419,3419,Net Banking,Refunded,0.0
+3420,3420,UPI,Refunded,0.0
+3421,3421,Credit Card,Paid,15880.77
+3422,3422,Credit Card,Paid,73780.63
+3423,3423,Credit Card,Paid,30439.8
+3424,3424,Credit Card,Paid,31141.08
+3425,3425,COD,Paid,69878.31
+3426,3426,UPI,Refunded,0.0
+3427,3427,UPI,Paid,6888.38
+3428,3428,Debit Card,Paid,64018.77
+3429,3429,Debit Card,Refunded,0.0
+3430,3430,COD,Refunded,0.0
+3431,3431,Debit Card,Paid,35894.01
+3432,3432,Credit Card,Paid,8061.71
+3433,3433,COD,Paid,31431.35
+3434,3434,Net Banking,Paid,12291.89
+3435,3435,Credit Card,Paid,73756.07
+3436,3436,Net Banking,Paid,49958.25
+3437,3437,Net Banking,Paid,56797.68
+3438,3438,UPI,Paid,28763.05
+3439,3439,Net Banking,Paid,51765.05
+3440,3440,UPI,Paid,43107.31
+3441,3441,Debit Card,Paid,71022.0
+3442,3442,Credit Card,Paid,66543.56
+3443,3443,Credit Card,Paid,22857.79
+3444,3444,Credit Card,Paid,74470.81
+3445,3445,UPI,Paid,24392.04
+3446,3446,UPI,Paid,45409.54
+3447,3447,Credit Card,Paid,66883.05
+3448,3448,Debit Card,Paid,63918.34
+3449,3449,Debit Card,Paid,67868.85
+3450,3450,Debit Card,Paid,4374.82
+3451,3451,UPI,Paid,33945.36
+3452,3452,Net Banking,Paid,56374.82
+3453,3453,Credit Card,Paid,6478.19
+3454,3454,Debit Card,Paid,1295.5
+3455,3455,Net Banking,Paid,15373.36
+3456,3456,Net Banking,Paid,52298.98
+3457,3457,Net Banking,Paid,27826.15
+3458,3458,Debit Card,Paid,53192.4
+3459,3459,Debit Card,Paid,19988.3
+3460,3460,UPI,Paid,6706.31
+3461,3461,UPI,Refunded,0.0
+3462,3462,UPI,Paid,60901.25
+3463,3463,Credit Card,Paid,6043.89
+3464,3464,UPI,Paid,60208.55
+3465,3465,Debit Card,Paid,54371.48
+3466,3466,Net Banking,Paid,5743.52
+3467,3467,UPI,Paid,65568.41
+3468,3468,Credit Card,Paid,9587.39
+3469,3469,UPI,Paid,69528.86
+3470,3470,Credit Card,Paid,32756.22
+3471,3471,COD,Paid,53914.95
+3472,3472,Net Banking,Paid,35965.29
+3473,3473,COD,Paid,53117.41
+3474,3474,UPI,Paid,33467.47
+3475,3475,COD,Paid,73077.18
+3476,3476,UPI,Paid,72967.92
+3477,3477,Credit Card,Paid,14435.08
+3478,3478,Debit Card,Refunded,0.0
+3479,3479,Credit Card,Paid,31215.01
+3480,3480,Credit Card,Paid,19195.76
+3481,3481,Debit Card,Refunded,0.0
+3482,3482,UPI,Paid,56695.13
+3483,3483,COD,Paid,26144.63
+3484,3484,Net Banking,Paid,61418.91
+3485,3485,Debit Card,Paid,73298.99
+3486,3486,COD,Refunded,0.0
+3487,3487,Debit Card,Paid,71967.56
+3488,3488,Debit Card,Paid,27179.38
+3489,3489,COD,Paid,22868.41
+3490,3490,UPI,Paid,14676.24
+3491,3491,Net Banking,Paid,26790.67
+3492,3492,Net Banking,Refunded,0.0
+3493,3493,Credit Card,Paid,65216.83
+3494,3494,UPI,Paid,55470.51
+3495,3495,Credit Card,Paid,59225.77
+3496,3496,Credit Card,Paid,27745.4
+3497,3497,UPI,Paid,44673.82
+3498,3498,Debit Card,Paid,29651.23
+3499,3499,Debit Card,Paid,2115.21
+3500,3500,COD,Paid,21186.38
+3501,3501,Credit Card,Paid,37685.7
+3502,3502,UPI,Paid,72697.94
+3503,3503,COD,Paid,71494.8
+3504,3504,Net Banking,Paid,11040.1
+3505,3505,Debit Card,Paid,31517.73
+3506,3506,COD,Paid,12315.88
+3507,3507,COD,Paid,46066.19
+3508,3508,Credit Card,Paid,25911.74
+3509,3509,UPI,Paid,42616.91
+3510,3510,Debit Card,Paid,28065.63
+3511,3511,Debit Card,Refunded,0.0
+3512,3512,Debit Card,Refunded,0.0
+3513,3513,Credit Card,Paid,25886.42
+3514,3514,COD,Paid,72427.81
+3515,3515,Credit Card,Paid,53253.81
+3516,3516,Debit Card,Refunded,0.0
+3517,3517,Credit Card,Paid,66114.25
+3518,3518,Net Banking,Paid,24463.29
+3519,3519,Debit Card,Refunded,0.0
+3520,3520,Debit Card,Paid,33986.63
+3521,3521,UPI,Refunded,0.0
+3522,3522,Debit Card,Paid,18870.63
+3523,3523,Credit Card,Paid,61950.34
+3524,3524,Debit Card,Paid,71771.74
+3525,3525,Credit Card,Paid,66299.41
+3526,3526,UPI,Paid,45578.57
+3527,3527,COD,Paid,66415.49
+3528,3528,UPI,Paid,18992.87
+3529,3529,UPI,Paid,19943.6
+3530,3530,UPI,Paid,49046.8
+3531,3531,Credit Card,Refunded,0.0
+3532,3532,COD,Paid,47128.8
+3533,3533,Debit Card,Paid,57005.39
+3534,3534,Net Banking,Paid,21058.23
+3535,3535,UPI,Paid,12636.13
+3536,3536,Net Banking,Paid,4405.55
+3537,3537,Net Banking,Refunded,0.0
+3538,3538,Debit Card,Paid,2397.16
+3539,3539,UPI,Paid,13760.88
+3540,3540,COD,Paid,21576.71
+3541,3541,Credit Card,Paid,66302.84
+3542,3542,Credit Card,Paid,5258.9
+3543,3543,Credit Card,Refunded,0.0
+3544,3544,Debit Card,Refunded,0.0
+3545,3545,Net Banking,Paid,31241.81
+3546,3546,Net Banking,Paid,41110.8
+3547,3547,Credit Card,Refunded,0.0
+3548,3548,Debit Card,Paid,12350.0
+3549,3549,COD,Paid,18325.27
+3550,3550,Credit Card,Refunded,0.0
+3551,3551,Credit Card,Paid,3658.41
+3552,3552,Debit Card,Paid,71604.37
+3553,3553,Net Banking,Paid,29370.63
+3554,3554,UPI,Paid,38513.4
+3555,3555,UPI,Paid,53748.29
+3556,3556,Credit Card,Paid,15409.27
+3557,3557,UPI,Paid,37114.15
+3558,3558,Credit Card,Paid,66182.7
+3559,3559,COD,Paid,16351.99
+3560,3560,Net Banking,Paid,20290.68
+3561,3561,Debit Card,Paid,62694.26
+3562,3562,Net Banking,Refunded,0.0
+3563,3563,Net Banking,Paid,48959.47
+3564,3564,Net Banking,Paid,72596.24
+3565,3565,UPI,Paid,14269.99
+3566,3566,COD,Paid,70014.72
+3567,3567,Credit Card,Refunded,0.0
+3568,3568,UPI,Paid,61430.59
+3569,3569,Debit Card,Paid,47145.76
+3570,3570,Credit Card,Paid,38576.9
+3571,3571,Net Banking,Paid,64596.67
+3572,3572,COD,Refunded,0.0
+3573,3573,COD,Paid,12811.67
+3574,3574,Credit Card,Refunded,0.0
+3575,3575,UPI,Refunded,0.0
+3576,3576,Debit Card,Paid,4227.09
+3577,3577,COD,Paid,23106.77
+3578,3578,Credit Card,Paid,7743.83
+3579,3579,Debit Card,Paid,55767.56
+3580,3580,UPI,Paid,49195.13
+3581,3581,Credit Card,Paid,23002.73
+3582,3582,UPI,Paid,68995.77
+3583,3583,Credit Card,Paid,13506.31
+3584,3584,COD,Paid,65299.49
+3585,3585,Net Banking,Paid,20619.98
+3586,3586,UPI,Paid,54991.83
+3587,3587,Net Banking,Paid,51012.44
+3588,3588,UPI,Paid,62368.62
+3589,3589,Debit Card,Paid,67356.9
+3590,3590,Debit Card,Paid,21476.86
+3591,3591,Credit Card,Refunded,0.0
+3592,3592,UPI,Paid,51880.8
+3593,3593,Net Banking,Paid,62736.74
+3594,3594,Debit Card,Paid,53809.91
+3595,3595,Net Banking,Paid,7086.99
+3596,3596,Debit Card,Paid,12710.16
+3597,3597,Debit Card,Paid,41551.29
+3598,3598,Net Banking,Paid,13460.22
+3599,3599,Net Banking,Paid,57664.84
+3600,3600,Net Banking,Paid,40899.01
+3601,3601,Debit Card,Refunded,0.0
+3602,3602,COD,Paid,48587.08
+3603,3603,COD,Paid,12738.57
+3604,3604,Credit Card,Paid,11306.26
+3605,3605,Credit Card,Paid,10894.34
+3606,3606,UPI,Refunded,0.0
+3607,3607,COD,Paid,41027.76
+3608,3608,Credit Card,Paid,19476.43
+3609,3609,Debit Card,Paid,17395.28
+3610,3610,Debit Card,Paid,9210.64
+3611,3611,Net Banking,Paid,70301.14
+3612,3612,UPI,Paid,43487.95
+3613,3613,Credit Card,Paid,48214.97
+3614,3614,COD,Paid,544.41
+3615,3615,Debit Card,Refunded,0.0
+3616,3616,Credit Card,Paid,56807.14
+3617,3617,Credit Card,Refunded,0.0
+3618,3618,Credit Card,Paid,1708.39
+3619,3619,UPI,Paid,62160.42
+3620,3620,Debit Card,Paid,34218.65
+3621,3621,Debit Card,Paid,30523.56
+3622,3622,Net Banking,Paid,29387.17
+3623,3623,COD,Paid,44431.96
+3624,3624,UPI,Paid,3619.68
+3625,3625,Net Banking,Paid,24312.57
+3626,3626,Net Banking,Paid,56592.39
+3627,3627,Net Banking,Refunded,0.0
+3628,3628,UPI,Refunded,0.0
+3629,3629,Credit Card,Paid,19285.65
+3630,3630,UPI,Paid,62381.94
+3631,3631,COD,Paid,28798.91
+3632,3632,Net Banking,Paid,3058.49
+3633,3633,Credit Card,Paid,46221.94
+3634,3634,COD,Paid,64772.39
+3635,3635,Debit Card,Paid,5647.92
+3636,3636,COD,Paid,42596.22
+3637,3637,UPI,Paid,54462.65
+3638,3638,Net Banking,Paid,38996.86
+3639,3639,COD,Paid,64089.85
+3640,3640,UPI,Paid,32291.5
+3641,3641,Net Banking,Paid,36419.89
+3642,3642,Credit Card,Paid,55967.54
+3643,3643,Credit Card,Paid,28565.61
+3644,3644,Net Banking,Paid,64984.64
+3645,3645,UPI,Paid,53680.18
+3646,3646,COD,Paid,12750.28
+3647,3647,Net Banking,Paid,2264.03
+3648,3648,Debit Card,Refunded,0.0
+3649,3649,UPI,Paid,40989.6
+3650,3650,UPI,Paid,33003.69
+3651,3651,Debit Card,Refunded,0.0
+3652,3652,Credit Card,Refunded,0.0
+3653,3653,Credit Card,Paid,2296.14
+3654,3654,COD,Paid,15140.52
+3655,3655,Credit Card,Paid,42023.95
+3656,3656,Credit Card,Paid,31287.55
+3657,3657,Net Banking,Paid,11480.35
+3658,3658,UPI,Paid,28203.46
+3659,3659,COD,Paid,39579.95
+3660,3660,Debit Card,Paid,23099.14
+3661,3661,Credit Card,Paid,64613.63
+3662,3662,UPI,Paid,35869.59
+3663,3663,COD,Paid,29395.39
+3664,3664,COD,Paid,11385.37
+3665,3665,COD,Paid,64658.32
+3666,3666,Net Banking,Paid,42678.73
+3667,3667,Debit Card,Paid,27448.33
+3668,3668,Debit Card,Paid,4945.64
+3669,3669,Debit Card,Paid,29899.85
+3670,3670,Credit Card,Refunded,0.0
+3671,3671,COD,Paid,68109.34
+3672,3672,Credit Card,Paid,48630.05
+3673,3673,UPI,Paid,45123.92
+3674,3674,COD,Paid,45186.72
+3675,3675,UPI,Paid,52983.34
+3676,3676,Debit Card,Paid,21165.51
+3677,3677,Debit Card,Paid,62806.17
+3678,3678,COD,Paid,38602.28
+3679,3679,COD,Paid,42233.98
+3680,3680,Debit Card,Paid,59043.3
+3681,3681,COD,Refunded,0.0
+3682,3682,Debit Card,Paid,46419.32
+3683,3683,Credit Card,Paid,65668.99
+3684,3684,Credit Card,Paid,69548.08
+3685,3685,Credit Card,Refunded,0.0
+3686,3686,Debit Card,Paid,39066.55
+3687,3687,COD,Paid,32076.68
+3688,3688,Credit Card,Paid,60267.21
+3689,3689,COD,Paid,51605.48
+3690,3690,COD,Paid,15732.6
+3691,3691,Debit Card,Paid,9232.2
+3692,3692,Debit Card,Paid,18903.52
+3693,3693,Debit Card,Paid,66601.86
+3694,3694,COD,Paid,29676.45
+3695,3695,COD,Paid,40536.94
+3696,3696,COD,Refunded,0.0
+3697,3697,Debit Card,Paid,743.4
+3698,3698,COD,Refunded,0.0
+3699,3699,Debit Card,Paid,38578.32
+3700,3700,Net Banking,Paid,73627.53
+3701,3701,Debit Card,Paid,8551.9
+3702,3702,UPI,Paid,10909.69
+3703,3703,COD,Paid,63614.52
+3704,3704,Net Banking,Paid,20496.86
+3705,3705,UPI,Paid,3475.34
+3706,3706,Debit Card,Refunded,0.0
+3707,3707,COD,Paid,32520.3
+3708,3708,COD,Paid,43010.97
+3709,3709,COD,Paid,63137.22
+3710,3710,Net Banking,Paid,24095.48
+3711,3711,Credit Card,Paid,40857.49
+3712,3712,Debit Card,Paid,43057.4
+3713,3713,Net Banking,Paid,9779.96
+3714,3714,Credit Card,Paid,18530.83
+3715,3715,Debit Card,Paid,21320.57
+3716,3716,Net Banking,Paid,43683.0
+3717,3717,UPI,Paid,16397.39
+3718,3718,Net Banking,Paid,53575.66
+3719,3719,Debit Card,Paid,56426.72
+3720,3720,COD,Paid,66194.57
+3721,3721,COD,Paid,24494.96
+3722,3722,Debit Card,Paid,62947.31
+3723,3723,Net Banking,Paid,52907.5
+3724,3724,Debit Card,Paid,59211.21
+3725,3725,Debit Card,Paid,30680.12
+3726,3726,UPI,Refunded,0.0
+3727,3727,UPI,Paid,70177.28
+3728,3728,COD,Paid,53623.69
+3729,3729,Net Banking,Paid,27284.28
+3730,3730,Net Banking,Paid,33676.9
+3731,3731,Debit Card,Paid,26443.14
+3732,3732,COD,Paid,12278.32
+3733,3733,Credit Card,Paid,39029.15
+3734,3734,Credit Card,Paid,73447.53
+3735,3735,COD,Paid,53179.29
+3736,3736,COD,Paid,41685.39
+3737,3737,Net Banking,Paid,34256.01
+3738,3738,Net Banking,Paid,65390.15
+3739,3739,UPI,Paid,12913.85
+3740,3740,Credit Card,Paid,4384.92
+3741,3741,Credit Card,Refunded,0.0
+3742,3742,COD,Refunded,0.0
+3743,3743,Debit Card,Paid,6240.04
+3744,3744,COD,Paid,40279.52
+3745,3745,COD,Paid,27985.33
+3746,3746,Credit Card,Paid,18800.67
+3747,3747,COD,Paid,20789.14
+3748,3748,Credit Card,Paid,67165.44
+3749,3749,Credit Card,Refunded,0.0
+3750,3750,Debit Card,Paid,62653.85
+3751,3751,UPI,Paid,18811.27
+3752,3752,UPI,Paid,18992.0
+3753,3753,Debit Card,Paid,73722.79
+3754,3754,Net Banking,Paid,39902.53
+3755,3755,COD,Paid,40839.44
+3756,3756,Debit Card,Refunded,0.0
+3757,3757,Net Banking,Refunded,0.0
+3758,3758,Credit Card,Refunded,0.0
+3759,3759,UPI,Paid,64415.55
+3760,3760,Debit Card,Refunded,0.0
+3761,3761,Net Banking,Paid,45527.48
+3762,3762,Credit Card,Paid,28334.94
+3763,3763,Credit Card,Paid,1695.09
+3764,3764,Credit Card,Paid,64957.19
+3765,3765,Credit Card,Paid,59635.16
+3766,3766,Debit Card,Refunded,0.0
+3767,3767,Debit Card,Paid,30243.32
+3768,3768,UPI,Paid,35015.8
+3769,3769,UPI,Refunded,0.0
+3770,3770,Net Banking,Paid,28365.66
+3771,3771,Debit Card,Paid,65472.41
+3772,3772,UPI,Paid,61671.52
+3773,3773,Debit Card,Paid,5547.8
+3774,3774,Credit Card,Refunded,0.0
+3775,3775,UPI,Paid,53477.32
+3776,3776,UPI,Paid,16792.69
+3777,3777,Net Banking,Paid,30554.2
+3778,3778,UPI,Paid,46822.06
+3779,3779,Net Banking,Refunded,0.0
+3780,3780,COD,Paid,57391.15
+3781,3781,Credit Card,Paid,56295.83
+3782,3782,Debit Card,Paid,25096.33
+3783,3783,UPI,Refunded,0.0
+3784,3784,UPI,Paid,29099.77
+3785,3785,Credit Card,Refunded,0.0
+3786,3786,Credit Card,Paid,42912.47
+3787,3787,Credit Card,Paid,41255.67
+3788,3788,UPI,Paid,74331.47
+3789,3789,Credit Card,Paid,54679.23
+3790,3790,Net Banking,Paid,68677.48
+3791,3791,Debit Card,Paid,6457.73
+3792,3792,Net Banking,Paid,54730.18
+3793,3793,Debit Card,Paid,43489.74
+3794,3794,COD,Paid,50038.14
+3795,3795,Credit Card,Paid,51353.81
+3796,3796,Debit Card,Paid,61212.42
+3797,3797,Net Banking,Paid,70525.53
+3798,3798,Debit Card,Paid,71431.48
+3799,3799,Credit Card,Paid,61893.14
+3800,3800,UPI,Paid,35093.89
+3801,3801,Net Banking,Paid,40894.59
+3802,3802,Credit Card,Paid,42709.68
+3803,3803,UPI,Refunded,0.0
+3804,3804,Net Banking,Refunded,0.0
+3805,3805,Net Banking,Paid,61222.03
+3806,3806,Debit Card,Paid,25367.05
+3807,3807,Net Banking,Refunded,0.0
+3808,3808,Credit Card,Paid,16445.13
+3809,3809,Debit Card,Paid,18621.07
+3810,3810,UPI,Paid,45049.67
+3811,3811,UPI,Paid,6616.07
+3812,3812,UPI,Paid,40757.6
+3813,3813,UPI,Refunded,0.0
+3814,3814,Debit Card,Paid,13729.19
+3815,3815,Debit Card,Refunded,0.0
+3816,3816,Debit Card,Paid,43113.8
+3817,3817,UPI,Refunded,0.0
+3818,3818,Credit Card,Refunded,0.0
+3819,3819,Net Banking,Refunded,0.0
+3820,3820,COD,Paid,20416.11
+3821,3821,UPI,Paid,62469.27
+3822,3822,COD,Paid,45659.5
+3823,3823,Debit Card,Paid,37482.96
+3824,3824,Credit Card,Paid,29807.81
+3825,3825,COD,Paid,35713.19
+3826,3826,Net Banking,Paid,22377.17
+3827,3827,Debit Card,Paid,60618.96
+3828,3828,Credit Card,Paid,24832.42
+3829,3829,COD,Paid,12063.82
+3830,3830,Credit Card,Refunded,0.0
+3831,3831,Debit Card,Paid,54346.34
+3832,3832,Net Banking,Paid,24336.3
+3833,3833,COD,Refunded,0.0
+3834,3834,Credit Card,Refunded,0.0
+3835,3835,Net Banking,Paid,49385.53
+3836,3836,Debit Card,Paid,26208.88
+3837,3837,Net Banking,Paid,14398.91
+3838,3838,Debit Card,Paid,64761.79
+3839,3839,Debit Card,Paid,72518.94
+3840,3840,UPI,Paid,42709.37
+3841,3841,Net Banking,Paid,71594.57
+3842,3842,Credit Card,Refunded,0.0
+3843,3843,Credit Card,Refunded,0.0
+3844,3844,UPI,Paid,13948.21
+3845,3845,COD,Paid,27374.2
+3846,3846,COD,Paid,25619.9
+3847,3847,COD,Paid,16224.1
+3848,3848,COD,Refunded,0.0
+3849,3849,UPI,Paid,69530.08
+3850,3850,Debit Card,Paid,72328.62
+3851,3851,Debit Card,Paid,74760.86
+3852,3852,UPI,Paid,1834.66
+3853,3853,Net Banking,Paid,62301.68
+3854,3854,COD,Refunded,0.0
+3855,3855,UPI,Paid,33970.71
+3856,3856,Net Banking,Paid,50298.2
+3857,3857,Credit Card,Paid,819.23
+3858,3858,UPI,Paid,18304.01
+3859,3859,COD,Paid,60278.14
+3860,3860,Debit Card,Refunded,0.0
+3861,3861,COD,Paid,45218.25
+3862,3862,UPI,Paid,40289.71
+3863,3863,Debit Card,Paid,69459.37
+3864,3864,Net Banking,Paid,41107.21
+3865,3865,Net Banking,Paid,24993.72
+3866,3866,Debit Card,Refunded,0.0
+3867,3867,Net Banking,Paid,49480.56
+3868,3868,Credit Card,Paid,67993.61
+3869,3869,Debit Card,Refunded,0.0
+3870,3870,UPI,Paid,52021.03
+3871,3871,UPI,Refunded,0.0
+3872,3872,Debit Card,Paid,5415.68
+3873,3873,UPI,Paid,8946.12
+3874,3874,Net Banking,Paid,57566.98
+3875,3875,Debit Card,Paid,9596.26
+3876,3876,Credit Card,Paid,27041.3
+3877,3877,Debit Card,Paid,60591.84
+3878,3878,UPI,Refunded,0.0
+3879,3879,COD,Paid,12590.76
+3880,3880,Debit Card,Paid,40343.29
+3881,3881,Net Banking,Paid,25843.47
+3882,3882,Net Banking,Paid,60641.99
+3883,3883,Net Banking,Paid,12980.46
+3884,3884,Credit Card,Paid,44183.41
+3885,3885,COD,Paid,70067.82
+3886,3886,Debit Card,Paid,34610.06
+3887,3887,Credit Card,Paid,67547.8
+3888,3888,Debit Card,Paid,43034.98
+3889,3889,UPI,Paid,25735.06
+3890,3890,UPI,Paid,64719.51
+3891,3891,COD,Paid,39278.31
+3892,3892,COD,Paid,35770.52
+3893,3893,UPI,Paid,57238.01
+3894,3894,Net Banking,Paid,24121.48
+3895,3895,Debit Card,Paid,3400.94
+3896,3896,Debit Card,Paid,72323.81
+3897,3897,Net Banking,Paid,74946.42
+3898,3898,Net Banking,Paid,73147.15
+3899,3899,UPI,Paid,55527.82
+3900,3900,Credit Card,Paid,24917.66
+3901,3901,Debit Card,Refunded,0.0
+3902,3902,Debit Card,Paid,7589.22
+3903,3903,Credit Card,Paid,66686.42
+3904,3904,Debit Card,Paid,60127.68
+3905,3905,COD,Paid,63189.31
+3906,3906,COD,Paid,60962.49
+3907,3907,Debit Card,Refunded,0.0
+3908,3908,UPI,Paid,67201.77
+3909,3909,Debit Card,Paid,68953.45
+3910,3910,UPI,Paid,55711.53
+3911,3911,UPI,Refunded,0.0
+3912,3912,UPI,Paid,60807.79
+3913,3913,Credit Card,Refunded,0.0
+3914,3914,COD,Paid,25387.68
+3915,3915,UPI,Paid,65068.57
+3916,3916,Credit Card,Paid,16772.13
+3917,3917,COD,Refunded,0.0
+3918,3918,COD,Paid,74228.69
+3919,3919,Credit Card,Paid,43463.46
+3920,3920,Credit Card,Paid,41293.5
+3921,3921,COD,Paid,50182.73
+3922,3922,COD,Paid,26147.96
+3923,3923,Credit Card,Paid,68350.59
+3924,3924,Net Banking,Paid,64282.43
+3925,3925,UPI,Paid,48801.15
+3926,3926,Credit Card,Paid,44509.93
+3927,3927,UPI,Paid,14234.67
+3928,3928,Credit Card,Paid,19034.12
+3929,3929,Net Banking,Paid,55993.57
+3930,3930,UPI,Paid,72408.88
+3931,3931,UPI,Paid,709.92
+3932,3932,Credit Card,Paid,1525.11
+3933,3933,UPI,Paid,11256.59
+3934,3934,COD,Paid,24720.82
+3935,3935,Credit Card,Paid,20992.31
+3936,3936,Credit Card,Paid,29496.22
+3937,3937,UPI,Paid,36924.06
+3938,3938,UPI,Paid,727.78
+3939,3939,Credit Card,Paid,56250.16
+3940,3940,Debit Card,Paid,8726.03
+3941,3941,Net Banking,Paid,13690.98
+3942,3942,Debit Card,Paid,39954.63
+3943,3943,Debit Card,Paid,48496.63
+3944,3944,Net Banking,Paid,72281.36
+3945,3945,Credit Card,Paid,33140.63
+3946,3946,COD,Paid,36699.74
+3947,3947,Debit Card,Paid,48320.69
+3948,3948,UPI,Paid,28127.14
+3949,3949,Debit Card,Paid,64719.18
+3950,3950,UPI,Paid,30576.75
+3951,3951,Credit Card,Paid,67458.79
+3952,3952,COD,Refunded,0.0
+3953,3953,Credit Card,Paid,60025.1
+3954,3954,Credit Card,Paid,37529.23
+3955,3955,COD,Paid,24889.56
+3956,3956,Credit Card,Paid,42812.35
+3957,3957,Net Banking,Paid,8580.73
+3958,3958,Credit Card,Paid,52354.01
+3959,3959,COD,Refunded,0.0
+3960,3960,Net Banking,Paid,42519.64
+3961,3961,UPI,Paid,15122.02
+3962,3962,COD,Paid,27087.61
+3963,3963,COD,Paid,37239.72
+3964,3964,Credit Card,Paid,51884.83
+3965,3965,Net Banking,Paid,31099.78
+3966,3966,UPI,Paid,40356.06
+3967,3967,Credit Card,Paid,74238.21
+3968,3968,UPI,Paid,55482.82
+3969,3969,Net Banking,Refunded,0.0
+3970,3970,Net Banking,Paid,74353.01
+3971,3971,COD,Refunded,0.0
+3972,3972,COD,Paid,7466.51
+3973,3973,Credit Card,Refunded,0.0
+3974,3974,Credit Card,Paid,35962.93
+3975,3975,Net Banking,Paid,56920.82
+3976,3976,UPI,Refunded,0.0
+3977,3977,COD,Paid,38025.68
+3978,3978,Debit Card,Paid,506.92
+3979,3979,UPI,Paid,34200.51
+3980,3980,UPI,Paid,7764.58
+3981,3981,Credit Card,Paid,21006.72
+3982,3982,Credit Card,Paid,55441.89
+3983,3983,UPI,Paid,15224.53
+3984,3984,UPI,Paid,33985.29
+3985,3985,Debit Card,Paid,54567.92
+3986,3986,Net Banking,Paid,56865.91
+3987,3987,Credit Card,Refunded,0.0
+3988,3988,UPI,Paid,28667.42
+3989,3989,Net Banking,Refunded,0.0
+3990,3990,UPI,Paid,6819.63
+3991,3991,Credit Card,Paid,31421.44
+3992,3992,COD,Paid,53670.43
+3993,3993,Debit Card,Refunded,0.0
+3994,3994,COD,Refunded,0.0
+3995,3995,Net Banking,Refunded,0.0
+3996,3996,Debit Card,Paid,46015.68
+3997,3997,UPI,Paid,19887.04
+3998,3998,COD,Paid,30733.3
+3999,3999,UPI,Refunded,0.0
+4000,4000,COD,Paid,9945.03
